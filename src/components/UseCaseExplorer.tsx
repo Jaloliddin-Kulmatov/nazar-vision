@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, Eye, Target, TriangleAlert } from "lucide-react";
+import { Eye, Lightbulb, Play, Target, TriangleAlert, Upload } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 
 export type UseCaseCard = {
@@ -14,10 +14,12 @@ export type UseCaseCard = {
   kpi: string;
   effort: 1 | 2 | 3;
   effortLabel: string;
-  demo?: { slug: string; title: string };
+  /** A concrete way to try this use case in the demo. */
+  example: string;
+  demo?: { slug: string; title: string; sample?: string };
 };
 
-type Labels = { all: string; problem: string; how: string; kpi: string; tryDemo: string; count: string };
+type Labels = { all: string; problem: string; how: string; kpi: string; tryDemo: string; count: string; example: string; openExample: string; tryOwn: string };
 
 const effortStyle = { 1: "border-lime/50 text-lime", 2: "border-cyan/50 text-cyan", 3: "border-pink/50 text-pink" } as const;
 
@@ -79,14 +81,37 @@ export default function UseCaseExplorer({
                 </dd>
               </div>
             </dl>
+            <p className="mt-4 flex gap-2.5 rounded-lg bg-bg-2 p-3 text-sm">
+              <Lightbulb className="mt-0.5 size-4 shrink-0 text-amber" aria-hidden="true" />
+              <span>
+                <span className="font-semibold">{labels.example}: </span>
+                <span className="text-muted">{c.example}</span>
+              </span>
+            </p>
             {c.demo && (
-              <Link
-                href={`/demos/${c.demo.slug}`}
-                className="group mt-5 inline-flex items-center gap-1.5 border-t border-line pt-4 text-sm text-cyan hover:text-lime"
-              >
-                {labels.tryDemo}: {c.demo.title}
-                <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-              </Link>
+              <div className="mt-4 border-t border-line pt-4">
+                <p className="mb-2.5 truncate text-xs text-dim">
+                  {labels.tryDemo}: {c.demo.title}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {c.demo.sample && (
+                    <Link
+                      href={`/demos/${c.demo.slug}?sample=${c.demo.sample}`}
+                      className="inline-flex min-h-10 items-center gap-1.5 rounded-lg bg-cyan px-3.5 py-2 text-sm font-semibold text-bg hover:bg-cyan-hi"
+                    >
+                      <Play className="size-4" aria-hidden="true" /> {labels.openExample}
+                    </Link>
+                  )}
+                  <Link
+                    href={`/demos/${c.demo.slug}?own=1`}
+                    className={`inline-flex min-h-10 items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-semibold ${
+                      c.demo.sample ? "border border-line-strong hover:border-text" : "bg-cyan text-bg hover:bg-cyan-hi"
+                    }`}
+                  >
+                    <Upload className="size-4" aria-hidden="true" /> {labels.tryOwn}
+                  </Link>
+                </div>
+              </div>
             )}
           </li>
         ))}

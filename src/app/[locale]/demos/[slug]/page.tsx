@@ -4,13 +4,13 @@ import { use } from "react";
 import { useTranslations } from "next-intl";
 import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowLeft, Cpu, HardDriveDownload, Briefcase, ExternalLink, Code2, BadgeCheck, Camera, BookOpen } from "lucide-react";
+import { ArrowLeft, Cpu, HardDriveDownload, Briefcase, ExternalLink, Code2, BadgeCheck, Camera, BookOpen, Play, Upload } from "lucide-react";
 import { Container, ButtonLink } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import DemoLoader from "@/components/demo/DemoLoader";
 import { DemoCards } from "@/components/sections";
-import { demos, demoSlugs, getDemo, industries, type DemoSlug } from "@/lib/content";
+import { demos, demoSlugs, getDemo, industries, useCases, type DemoSlug } from "@/lib/content";
 import { guides } from "@/lib/guides";
 import type { Locale } from "@/i18n/routing";
 
@@ -38,6 +38,8 @@ export default function DemoPage({ params }: PageProps<"/[locale]/demos/[slug]">
   const Icon = meta.icon;
   const usedIn = industries.filter((i) => i.demos.includes(meta.slug));
   const guide = guides.find((g) => g.demo === meta.slug);
+  const uc = useTranslations("useCases");
+  const examples = useCases.filter((u) => u.demo === meta.slug).slice(0, 6);
   // Same job first (other safety demos for a safety demo), then the rest.
   const others = demos.filter((d) => d.slug !== meta.slug);
   const related = [...others.filter((d) => d.group === meta.group), ...others.filter((d) => d.group !== meta.group)]
@@ -139,6 +141,35 @@ export default function DemoPage({ params }: PageProps<"/[locale]/demos/[slug]">
             </div>
           </div>
         </div>
+
+        {examples.length > 0 && (
+          <div className="mt-12">
+            <h2 className="mb-5 font-display text-2xl font-bold">{t("ui.examplesTitle")}</h2>
+            <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {examples.map((u) => (
+                <li key={u.id} className="flex flex-col rounded-xl border border-line bg-panel/60 p-5">
+                  <p className="text-xs text-dim">{ind(`${u.industry}.name`)}</p>
+                  <h3 className="mt-1 font-semibold">{uc(`items.${u.id}.title`)}</h3>
+                  <p className="mt-2 flex-1 text-sm text-muted">{uc(`items.${u.id}.example`)}</p>
+                  <p className="mt-3 text-xs text-dim">
+                    {uc("kpi")}: {uc(`items.${u.id}.kpi`)}
+                  </p>
+                  {/* Plain links: a full load restarts the demo on the chosen sample. */}
+                  <div className="mt-4 flex flex-wrap gap-2 text-sm">
+                    {u.sample && (
+                      <a href={`/${locale}/demos/${meta.slug}?sample=${u.sample}`} className="inline-flex items-center gap-1.5 font-semibold text-cyan hover:text-cyan-hi">
+                        <Play className="size-4" aria-hidden="true" /> {uc("openExample")}
+                      </a>
+                    )}
+                    <a href={`/${locale}/demos/${meta.slug}?own=1`} className="inline-flex items-center gap-1.5 text-muted hover:text-text">
+                      <Upload className="size-4" aria-hidden="true" /> {uc("tryOwn")}
+                    </a>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         {related.length > 0 && (
           <div className="mt-16">

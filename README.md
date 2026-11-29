@@ -1,6 +1,6 @@
 # Nazar Vision — computer vision & robot perception website
 
-Marketing site for a computer-vision firm, in English, Uzbek and Russian. It has 24 live in-browser demos (with sample videos), free downloadable source code for all of them (behind a free sign-up), a services section, 36 use cases and a licence-aware open-source library. The site shows no prices: every project is quoted after a free check.
+Marketing site for a computer-vision firm, in English, Uzbek and Russian. It has 27 live in-browser demos (with sample videos), free downloadable source code for all of them (behind a free sign-up), a services section, 50 use cases and a licence-aware open-source library. The site shows no prices: every project is quoted after a free check.
 
 ## Run
 
@@ -56,7 +56,11 @@ The PPE demo downloads OWLv2 (163 MB), "Ask about a photo" and the plate reader 
 
 Every model has a licence that allows commercial use, shown on its demo page (`licence` in `src/lib/content.ts`). Apple's MobileCLIP was replaced by OpenAI CLIP because MobileCLIP's weights are licensed for research only.
 
-The alert demos (safety zone, people counter, speed, plate reader, fire/smoke, fall, left-behind) keep an event log that downloads as CSV. Their rules are plain, tested code in `src/lib/demo/` (`plates.ts`, `fall.ts`, `leftBehind.ts`). Demos with small models (7 MB or less) start a sample video as soon as the page opens. Add `?sample=<key>` to a demo URL to open it on a given sample.
+The alert demos (safety zone, people counter, speed, plate reader, fire/smoke, fall, left-behind) keep an event log that downloads as CSV.
+
+**Use cases you can try.** Each of the 50 use cases (`useCases` in `src/lib/content.ts`) has a worked example and two buttons: "Open the example" starts its demo on the matching sample (`?sample=<key>`), and "Try with my photo or video" opens the demo with the upload highlighted and a tip on what to film (`?own=1`; the tip is `demos.items.<slug>.yours`). `npm test` checks that every use case's sample really exists in its demo. Demo pages list the use cases they serve.
+
+Newer demos: **Count anything** (OWLv2, type what to count), **Passport and ID reader** (Tesseract + ICAO 9303 check digits, with generated specimens, never real documents) and **Zone occupancy** (busy time and share of time per drawn zone). Their rules are plain, tested code in `src/lib/demo/` (`plates.ts`, `fall.ts`, `leftBehind.ts`). Demos with small models (7 MB or less) start a sample video as soon as the page opens. Add `?sample=<key>` to a demo URL to open it on a given sample.
 
 ## Free source code and sign-up
 

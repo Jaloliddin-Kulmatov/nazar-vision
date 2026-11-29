@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nazar Vision — Biznes uchun kompyuter ko‘rish va robot idroki",
-    "description": "Zavod, ombor va do‘konlar uchun kompyuter ko‘rishi: xavfsizlik, sanash, davlat raqamlari va sifat nazorati. Brauzerda 24 ta jonli demo."
+    "description": "Zavod, ombor va do‘konlar uchun kompyuter ko‘rishi: xavfsizlik, sanash, davlat raqamlari va sifat nazorati. Brauzerda 27 ta jonli demo."
   },
   "nav": {
     "solutions": "Yechimlar",
@@ -48,7 +48,7 @@
     },
     "stats": [
       {
-        "value": "24",
+        "value": "27",
         "label": "namuna videolari bilan jonli demo"
       },
       {
@@ -163,7 +163,7 @@
     "scenes": {
       "title": "Sahnani tanlang va model ishini ko‘ring",
       "subtitle": "Har biri shu videoda allaqachon ishlayotgan demoni ochadi. Keyin veb-kamerani yoqing yoki o‘z videongizni yuklang.",
-      "all": "Barcha 24 ta demo",
+      "all": "Barcha 27 ta demo",
       "items": {
         "safety-zone": "Yuklagichli ombor",
         "ppe-check": "Planshetli ishchi",
@@ -610,122 +610,164 @@
       "object-detection": {
         "title": "Obyektlarni aniqlash",
         "short": "80 turdagi kundalik obyektlarni topib belgilaydi. Real vaqt modeli va aniqroq model o‘rtasida almashtiring.",
-        "business": "Mahsulot, transport, asbob yoki odamlarni jonli kamera yoki yozilgan videoda sanash uchun asos."
+        "business": "Mahsulot, transport, asbob yoki odamlarni jonli kamera yoki yozilgan videoda sanash uchun asos.",
+        "yours": "obyektingizdan odamlar, mashinalar yoki tovar aniq ko‘rinadigan rasm yoki qisqa video."
       },
       "people-counter": {
         "title": "Chiziq orqali sanash",
         "short": "Chiziq chizing va undan har ikki yo‘nalishda o‘tgan odamlar, mashinalar yoki butilkalarni sanang.",
-        "business": "Do‘kon va ofislarda tashriflar, transport oqimi va konveyerdan o‘tgan mahsulotlar soni."
+        "business": "Do‘kon va ofislarda tashriflar, transport oqimi va konveyerdan o‘tgan mahsulotlar soni.",
+        "yours": "eshik yoki konveyerni yuqoridan yoki baland burchakdan olingan, 30 soniyadan uzun video."
       },
       "face-anonymizer": {
         "title": "Yuzni anonimlashtirish",
         "short": "Yuzlarni aniqlab, avtomatik xiralashtiradi — maxfiylik birinchi o‘rinda.",
-        "business": "Maxfiylik talablariga mos tahlil va video ulashish."
+        "business": "Maxfiylik talablariga mos tahlil va video ulashish.",
+        "yours": "odamlar bor har qanday rasm yoki video; yuzlar kamida 20 piksel."
       },
       "pose-estimation": {
         "title": "Pozani aniqlash",
         "short": "Holat va harakatni tushunish uchun tanadagi 33 nuqtani kuzatadi.",
-        "business": "Ergonomika, yiqilishni aniqlash, fitnes va sport."
+        "business": "Ergonomika, yiqilishni aniqlash, fitnes va sport.",
+        "yours": "odam butunlay ko‘rinadigan, yondan yoki oldindan olingan video."
       },
       "hand-gestures": {
         "title": "Qo‘l imo-ishoralari",
         "short": "Imo-ishoralarni taniydi va har bir qo‘lda 21 nuqtani kuzatadi.",
-        "business": "Kontaktsiz kiosklar va gigiyenik boshqaruv."
+        "business": "Kontaktsiz kiosklar va gigiyenik boshqaruv.",
+        "yours": "veb-kamerangiz va yaxshi yorug‘likda uning oldida ko‘tarilgan qo‘l."
       },
       "ocr": {
         "title": "Matnni tanish (OCR)",
         "short": "Rasmlardagi bosma matnni ingliz, o‘zbek va rus tillarida o‘qiydi.",
-        "business": "Hisob-fakturalar, cheklar, blankalar va yorliqlar."
+        "business": "Hisob-fakturalar, cheklar, blankalar va yorliqlar.",
+        "yours": "hujjat yoki yorliqning tekis, yaxshi yoritilgan rasmi; harflar balandligi kamida 20 piksel."
       },
       "barcode-scanner": {
         "title": "Shtrix-kod va QR skaner",
         "short": "QR, EAN, Code 128, DataMatrix va boshqalarni o‘qiydi.",
-        "business": "Inventar, logistika va mahsulotni kuzatish."
+        "business": "Inventar, logistika va mahsulotni kuzatish.",
+        "yours": "kadrning kamida uchdan birini egallagan shtrix-kod yoki QR ning tiniq rasmi."
       },
       "background-removal": {
         "title": "Fonni olib tashlash",
         "short": "Katalog uchun odam va mahsulotlarni toza qirqib oladi.",
-        "business": "Internet-do‘kon uchun ko‘plab mahsulot rasmlari."
+        "business": "Internet-do‘kon uchun ko‘plab mahsulot rasmlari.",
+        "yours": "har qanday fondagi mahsulot rasmi."
       },
       "defect-check": {
         "title": "Zero-shot sifat tekshiruvi",
         "short": "O‘z yorliqlaringizni yozing — masalan, «tirnalgan» va «toza» — model rasmni baholaydi.",
-        "business": "Maxsus o‘qitishdan oldin tekshiruv imkoniyatini tez sinash."
+        "business": "Maxsus o‘qitishdan oldin tekshiruv imkoniyatini tez sinash.",
+        "yours": "yaxshi buyumning va nuqsonli buyumning bittadan yaqin rasmi, keyin o‘z sinflaringizni yozing."
       },
       "depth-estimation": {
         "title": "Chuqurlikni aniqlash",
         "short": "Bitta rasmdan har bir pikselning kameradan qanchalik uzoqligini baholaydi.",
-        "business": "Hajmni baholash, robototexnika va fazoviy tahlil."
+        "business": "Hajmni baholash, robototexnika va fazoviy tahlil.",
+        "yours": "xona, javon yoki stol ustidagi buyumlar rasmi."
       },
       "safety-zone": {
         "title": "Xavfli zona ogohlantirishi",
         "short": "Dastgoh yoki yuklagich yo‘lagi yonidagi hududni belgilang. Odam unga qadam qo‘yishi bilan signal chalinadi.",
-        "business": "Press, robot, konveyer va yuklagich yo‘laklari yonida ishchilar xavfsizligi. Har bir buzilish davomiyligi bilan qayd etiladi."
+        "business": "Press, robot, konveyer va yuklagich yo‘laklari yonida ishchilar xavfsizligi. Har bir buzilish davomiyligi bilan qayd etiladi.",
+        "yours": "bosh balandligidan yuqoridan olingan, kamida 20 soniyalik qo‘zg‘almas kamera videosi."
       },
       "ppe-check": {
         "title": "SHHV nazorati",
         "short": "Ishchilar nima kiyishi kerakligini yozing: kaska, nimcha, qo‘lqop. Model har birini topadi va kimda yetishmasligini ko‘rsatadi.",
-        "business": "Zavod, qurilish maydoni va omborlarda xavfsizlik talablariga rioya qilish — birinchi pilot uchun maxsus o‘qitishsiz."
+        "business": "Zavod, qurilish maydoni va omborlarda xavfsizlik talablariga rioya qilish — birinchi pilot uchun maxsus o‘qitishsiz.",
+        "yours": "3–10 metr masofadan olingan, bosh va gavdasi ko‘rinadigan ishchilar rasmi."
       },
       "fatigue-monitor": {
         "title": "Operator charchog‘i",
         "short": "Yuzda ko‘z yumilishi, ko‘z qisish va esnashni kuzatadi, mudroq va mikrouyqu haqida ogohlantiradi.",
-        "business": "Yuk mashinasi, avtobus va yuklagich haydovchilari, kran va boshqaruv xonasi operatorlari uzoq smenalarda."
+        "business": "Yuk mashinasi, avtobus va yuklagich haydovchilari, kran va boshqaruv xonasi operatorlari uzoq smenalarda.",
+        "yours": "veb-kamerangiz, yuz kadrda, haydovchi yoki operator o‘tirgandek."
       },
       "segment-anything": {
         "title": "Istalgan obyektni ajratish",
         "short": "Istalgan obyektni bosing — u pikselgacha aniq niqob bilan ajratiladi, so‘ng uni o‘lchang yoki yuklab oling.",
-        "business": "Detal va nuqsonlarni o‘lchash, bir necha daqiqada o‘qitish ma’lumotlarini tayyorlash, robot ushlashi."
+        "business": "Detal va nuqsonlarni o‘lchash, bir necha daqiqada o‘qitish ma’lumotlarini tayyorlash, robot ushlashi.",
+        "yours": "o‘lchash yoki olish kerak bo‘lgan detallar yoki tovar rasmi."
       },
       "movement-heatmap": {
         "title": "Harakat issiqlik xaritasi",
         "short": "Odamlar yoki mashinalar qayerda ko‘p vaqt o‘tkazishini ko‘ring. Video qancha uzoq ishlasa, gavjum joylar va bo‘sh burchaklar shuncha aniq bo‘ladi.",
-        "business": "Do‘kon rejasi va mahsulot joylashuvi, ombor yo‘laklaridan foydalanish, sexdagi tor joylar, yangi kamera yoki belgi qo‘yiladigan joy."
+        "business": "Do‘kon rejasi va mahsulot joylashuvi, ombor yo‘laklaridan foydalanish, sexdagi tor joylar, yangi kamera yoki belgi qo‘yiladigan joy.",
+        "yours": "savdo zali yoki ombordagi qo‘zg‘almas kameradan bir daqiqadan uzun video."
       },
       "queue-dwell": {
         "title": "Navbat va kutish vaqti",
         "short": "Kassa, peshtaxta yoki eshikni belgilang. U yerda nechta odam va qancha kutayotganini ko‘ring; navbat uzayib ketsa ogohlantirish.",
-        "business": "Mijozlar ketib qolmasdan yangi kassa ochish, bank va klinikalarda xizmat vaqtini o‘lchash, darvoza oldida yuk mashinalari qancha kutishini bilish."
+        "business": "Mijozlar ketib qolmasdan yangi kassa ochish, bank va klinikalarda xizmat vaqtini o‘lchash, darvoza oldida yuk mashinalari qancha kutishini bilish.",
+        "yours": "odamlar kutadigan kassa, peshtaxta yoki darvozaning baland burchakdan olingan videosi."
       },
       "vehicle-speed": {
         "title": "Transport tezligi",
         "short": "Ikki chiziq va ma’lum masofa har qanday kamerani tezlik nazoratiga aylantiradi. Har bir mashinaning km/soat tezligi ko‘rinadi, oshirganlar belgilanadi.",
-        "business": "Zavod va ombor hududida, hovlilar va avtoturargohlarda tezlik nazorati; radarsiz transport tadqiqotlari."
+        "business": "Zavod va ombor hududida, hovlilar va avtoturargohlarda tezlik nazorati; radarsiz transport tadqiqotlari.",
+        "yours": "ikki belgi orasidagi masofa ma’lum bo‘lgan yo‘lning qo‘zg‘almas kamera videosi."
       },
       "image-enhance": {
         "title": "Tasvirni yaxshilash",
         "short": "Kichik yoki xira kamera kadrini ikki baravar kattalashtiring va tiniqlashtiring, keyin oldin va keyingisini slayder bilan solishtiring.",
-        "business": "Eski kameralardan o‘qiladigan tafsilotlar, tahlil uchun tiniqroq kadrlar, kamera uzoqda bo‘lsa boshqa modellar uchun yaxshiroq kirish."
+        "business": "Eski kameralardan o‘qiladigan tafsilotlar, tahlil uchun tiniqroq kadrlar, kamera uzoqda bo‘lsa boshqa modellar uchun yaxshiroq kirish.",
+        "yours": "kuzatuv kamerangizdan kichik yoki xira kadr."
       },
       "scene-describe": {
         "title": "Rasm haqida so‘rang",
         "short": "Bitta model sahnani so‘z bilan tasvirlaydi, undagi narsalarni sanaydi, siz yozgan narsani topadi va matnni o‘qiydi.",
-        "business": "Kamera arxivida qidiruv, hodisalar haqida avtomatik yozuvlar, xodimlar yuborgan rasmlarni tekshirish, detektor o‘rgatilmagan narsalarni topish."
+        "business": "Kamera arxivida qidiruv, hodisalar haqida avtomatik yozuvlar, xodimlar yuborgan rasmlarni tekshirish, detektor o‘rgatilmagan narsalarni topish.",
+        "yours": "obyektingizning har qanday rasmi; aniq bir buyumni topishni so‘rang."
       },
       "plate-reader": {
         "title": "Davlat raqamini o‘qish (O‘zbekiston)",
         "short": "Rasmdagi avtomobil raqamlarini topadi va o‘qiydi, O‘zbekiston formatini tekshiradi, viloyatni ko‘rsatadi va ro‘yxatingizdagi raqamlarni belgilaydi.",
-        "business": "Omborlar, avtoturargohlar va yoqilg‘i shoxobchalaridagi shlagbaumlar, yuk mashinalarining kirib-chiqishini hisobga olish, qo‘riqchi yozib o‘tirmasdan ruxsat va taqiq ro‘yxatlari."
+        "business": "Omborlar, avtoturargohlar va yoqilg‘i shoxobchalaridagi shlagbaumlar, yuk mashinalarining kirib-chiqishini hisobga olish, qo‘riqchi yozib o‘tirmasdan ruxsat va taqiq ro‘yxatlari.",
+        "yours": "raqam kengligi kamida 130 piksel bo‘lgan, oldidan yoki orqasidan olingan rasm."
       },
       "fire-smoke": {
         "title": "Olov va tutun ogohlantirishi",
         "short": "Kamerada olov va tutunni kuzatadi. Ketma-ket bir nechta tekshiruv rozi bo‘lgandagina signal chalinadi, shuning uchun quyosh botishi yoki chiroq yolg‘on signal bermaydi.",
-        "business": "Omborlar, sexlar, avtoturargohlar va ochiq maydonlarda, o‘rnatilgan kameralar orqali, baland shiftdagi tutun datchigidan oldin erta ogohlantirish."
+        "business": "Omborlar, sexlar, avtoturargohlar va ochiq maydonlarda, o‘rnatilgan kameralar orqali, baland shiftdagi tutun datchigidan oldin erta ogohlantirish.",
+        "yours": "ombor yoki hovliga qaragan kamera videosi; oddiy tasvirda signal bo‘lmasligi kerak."
       },
       "fall-detection": {
         "title": "Yiqilish va polda yotgan odam",
         "short": "Har bir odamning tana holatini kuzatadi. Kimdir yiqilsa signal beradi, polda yotib turmayotgan odam uchun esa yumshoqroq ogohlantirish.",
-        "business": "Qariyalar uylari, shifoxonalar, ombor va zavodlarda yolg‘iz ishlovchilar, tungi smenalar: yordam tasodifan kimdir o‘tib qolganda emas, bir necha daqiqada keladi."
+        "business": "Qariyalar uylari, shifoxonalar, ombor va zavodlarda yolg‘iz ishlovchilar, tungi smenalar: yordam tasodifan kimdir o‘tib qolganda emas, bir necha daqiqada keladi.",
+        "yours": "odam butunlay ko‘rinadigan video; yoki veb-kameradan uzoqlashib o‘tiring yoki yoting."
       },
       "video-search": {
         "title": "Videodan matn bilan qidirish",
         "short": "Nima qidirayotganingizni yozing, masalan «oq furgon» yoki «quti ko‘tarib ketayotgan odam», va mos lahzalarga darhol o‘ting.",
-        "business": "Soatlab yozuvdan hodisani soniyalarda topish: yetkazib berish, mashina, qizil kurtkali odam. Hech kim arxivni aylantirib o‘tirmaydi."
+        "business": "Soatlab yozuvdan hodisani soniyalarda topish: yetkazib berish, mashina, qizil kurtkali odam. Hech kim arxivni aylantirib o‘tirmaydi.",
+        "yours": "kameralaringizdan biridan bir necha daqiqagacha bo‘lgan yozuv."
       },
       "left-behind": {
         "title": "Qoldirilgan buyum",
         "short": "Qo‘yib ketilgan, yonida hech kim yo‘q sumka, ryukzak yoki chamadonni sezadi va siz tanlagan vaqtdan keyin signal beradi.",
-        "business": "Vokzallar, aeroportlar, savdo markazlari va bank zallari: har bir ekran oldida operator o‘tirmasdan egasiz sumkalar va yo‘qolgan buyumlarni tez topish."
+        "business": "Vokzallar, aeroportlar, savdo markazlari va bank zallari: har bir ekran oldida operator o‘tirmasdan egasiz sumkalar va yo‘qolgan buyumlarni tez topish.",
+        "yours": "zal yoki perronda sumka qo‘yiladigan qo‘zg‘almas kamera videosi."
+      },
+      "count-anything": {
+        "title": "Istalgan narsani sanash",
+        "short": "Nimani sanashni yozing, masalan «quti», «qop» yoki «shisha», va rasmdagi har biri topiladi, raqamlanadi va sanaladi. O‘qitish shart emas.",
+        "business": "Telefon rasmi bo‘yicha inventarizatsiya, ombordagi paddon va qoplar, liniyadagi shishalar, qo‘radagi hayvonlar.",
+        "yours": "javon, paddon, konveyer yoki qo‘ra rasmi, keyin nimani sanashni yozing."
+      },
+      "id-reader": {
+        "title": "Pasport va ID-kartani o‘qish",
+        "short": "Pasport va ID-kartalarning mashinada o‘qiladigan zonasini o‘qiydi va o‘qishni rasmiy nazorat raqamlari bilan tasdiqlaydi. Brauzerda ishlaydi.",
+        "business": "Mehmonxonaga joylashtirish, bank va aloqa operatorida rasmiylashtirish, avtoijara va HR: pasport ma’lumotlarini qayta yozmasdan.",
+        "yours": "pasportning surat sahifasi yoki ID-kartaning orqa tomonining tekis, yaxshi yoritilgan rasmi."
+      },
+      "zone-occupancy": {
+        "title": "Zonalar bandligi",
+        "short": "Stollar, peshtaxtalar, doklar yoki avtoturargoh joylari ustiga zona chizing. Qaysilari bo‘sh, har biri qancha band va vaqtning qancha qismi ekanini ko‘rasiz.",
+        "business": "Ish joylari va dastgohlar bandligi, peshtaxtadagi xodimlar, yuklash doklari, avtoturargoh joylari, restoran stollari.",
+        "yours": "stollar, peshtaxtalar, doklar yoki avtoturargoh joylarining qo‘zg‘almas kamera videosi; keyin har biriga zona chizing."
       }
     },
     "ui": {
@@ -833,7 +875,9 @@
         "suitcasePlatformVideo": "Perrondagi chamadon",
         "luggageFloorVideo": "Poldagi chamadon",
         "luggageOwnerVideo": "Chamadoni bilan egasi",
-        "manLyingVideo": "Polda yotgan erkak"
+        "manLyingVideo": "Polda yotgan erkak",
+        "passportSpecimen": "Pasport namunasi",
+        "idSpecimen": "ID-karta namunasi"
       },
       "style": "Uslub",
       "uploadMedia": "Rasm yoki video yuklash",
@@ -1063,7 +1107,51 @@
       "searchIndexed": "{n} ta kadr {s} s da o‘qildi",
       "ownCamerasTitle": "Buni o‘z kameralaringizda xohlaysizmi?",
       "ownCamerasText": "Ikki haftalik pilotda obyektingizga o‘rnatamiz va qaror qilishingizdan oldin o‘z videongizdagi aniqlikni ko‘rsatamiz.",
-      "ownCamerasCta": "Pilot so‘rash"
+      "ownCamerasCta": "Pilot so‘rash",
+      "yoursTitle": "O‘zingiznikini sinang",
+      "examplesTitle": "Ushbu demo bilan sinash uchun misollar",
+      "countRun": "Sanash",
+      "countThreshold": "Kerakli ishonch",
+      "countEvent": "Sanaldi",
+      "countNote": "Inglizcha, har biri bir-ikki so‘z, vergul bilan yozing. Ba’zilari o‘tkazib yuborilsa, ishonchni pasaytiring.",
+      "idResult": "Nima o‘qildi",
+      "idNone": "Mashinada o‘qiladigan zona topilmadi. Sahifani tekis, yaxshi yorug‘likda, pastdagi <<< bor ikki-uch qator tiniq chiqadigan qilib suratga oling.",
+      "idValid": "{format}: barcha nazorat raqamlari mos",
+      "idInvalid": "O‘qildi, lekin ba’zi nazorat raqamlari mos emas: qayta suratga oling",
+      "idFields": {
+        "type": "Hujjat",
+        "state": "Kim bergan",
+        "surname": "Familiya",
+        "given": "Ism",
+        "number": "Raqam",
+        "nationality": "Fuqarolik",
+        "birth": "Tug‘ilgan sana",
+        "sex": "Jins",
+        "expiry": "Amal qilish muddati"
+      },
+      "idChecks": {
+        "number": "raqam",
+        "birth": "tug‘ilgan sana",
+        "expiry": "muddat",
+        "composite": "butun qator"
+      },
+      "idHide": "Shaxsiy ma’lumotni yashirish",
+      "idHowTitle": "Qanday ishlaydi",
+      "idHow": "Pasport va ID-kartaning pastida bosh harflar va <<< dan iborat ikki-uch qator bor. Har bir asosiy maydon nazorat raqami bilan tugaydi, shuning uchun to‘g‘ri o‘qishni taxmin emas, isbotlash mumkin.",
+      "idPrivacy": "Rasm brauzeringizda o‘qiladi va hech qayerga yuklanmaydi. Namunalar haqiqiy odamlar emas, yaratilgan namunalar.",
+      "occZone": "{n}-zona",
+      "occStart": "Zona band",
+      "occEnd": "Zona bo‘sh",
+      "occBusy": "band",
+      "occFree": "bo‘sh",
+      "occFreeOf": "/ {n} zona bo‘sh",
+      "occShareHint": "video boshlangandan beri band vaqt % · tashriflar soni",
+      "occStatus": "Zonalar",
+      "occZones": "Zona chizish",
+      "occAdd": "Zona qo‘shish",
+      "occClear": "Tozalash",
+      "occDrawing": "Rasmda 4 burchakdan {n}-sini bosing.",
+      "occHint": "«Zona qo‘shish»ni bosing, so‘ng to‘rt burchakni: stol, peshtaxta, dok yoki avtoturargoh joyi. Oltitagacha zona."
     },
     "card": {
       "video": "Video va veb-kamera",
@@ -1391,7 +1479,7 @@
   },
   "useCases": {
     "eyebrow": "Qo‘llanilishi",
-    "title": "Kameralar biznesingiz uchun bajara oladigan 36 ta ish",
+    "title": "Kameralar biznesingiz uchun bajara oladigan 50 ta ish",
     "subtitle": "Zavod, ombor, do‘kon va yo‘llarda uchraydigan aniq muammolar, ko‘rish tizimi ular bilan nima qiladi va nimani o‘lchash kerak. Ko‘pchiligi 2–4 haftalik pilotdan boshlanadi.",
     "all": "Hammasi",
     "count": "{n} ta holat ko‘rsatilmoqda",
@@ -1411,219 +1499,356 @@
         "title": "Yig‘ishni tekshirish",
         "problem": "Yetishmayotgan vint, qisqich yoki kabel faqat yakuniy sinovda yoki mijozda aniqlanadi.",
         "how": "Kamera har bir mahsulotni postda tekshiradi va barcha qismlar joyida ekanini tasdiqlaydi.",
-        "kpi": "qism yetishmasligi darajasi, qayta ishlash soatlari"
+        "kpi": "qism yetishmasligi darajasi, qayta ishlash soatlari",
+        "example": "Ombor videosini oching: har bir obyekt ramkaga olinadi. Liniyada yetishmayotgan detal — bu yetishmayotgan ramka."
       },
       "surface": {
         "title": "Sirt nuqsonlarini nazorat qilish",
         "problem": "Tirnalish, botiq va dog‘larni charchagan ko‘z baholaydi, har smenada har xil.",
         "how": "Yaxshi va yomon detallaringizda o‘qitilgan model nuqsonlarni liniya tezligida belgilaydi va har birining rasmini saqlaydi.",
-        "kpi": "o‘tkazib yuborish darajasi, soxta brak, soatiga tekshiruvlar"
+        "kpi": "o‘tkazib yuborish darajasi, soxta brak, soatiga tekshiruvlar",
+        "example": "Mashina rasmini oching va «toza mashina, shikastlangan mashina»ni solishtiring. O‘z detallaringiz uchun sinflarni yozing."
       },
       "fillLevel": {
         "title": "To‘ldirish darajasi va qopqoq nazorati",
         "problem": "Kam to‘ldirilgan butilkalar va bo‘sh qopqoqlar o‘tib ketib, shikoyat bo‘lib qaytadi.",
         "how": "Har bir idish o‘tayotganda o‘lchanadi; me’yordan tashqarilari saralash darvozasiga yo‘naltiriladi.",
-        "kpi": "kam to‘ldirish ulushi, ortiqcha sarf"
+        "kpi": "kam to‘ldirish ulushi, ortiqcha sarf",
+        "example": "Shishalar kadrini oching va shishani bosing: u aniq qirqib olinadi, to‘ldirish darajasi shunday o‘lchanadi."
       },
       "labelCheck": {
         "title": "Yorliq, sana va partiya kodini tekshirish",
         "problem": "Noto‘g‘ri yorliq yoki o‘qib bo‘lmaydigan yaroqlilik muddati mahsulotni qaytarib olishga olib keladi.",
         "how": "OCR bosilgan matnni o‘qiydi va ishlab chiqarish buyurtmasidagi partiya bilan solishtiradi.",
-        "kpi": "noto‘g‘ri yorliqlar, qaytarib olish xavfi"
+        "kpi": "noto‘g‘ri yorliqlar, qaytarib olish xavfi",
+        "example": "Uch tildagi hisob-fakturani oching va bir yo‘la o‘qing. Keyin liniyangizdagi yorliqni suratga oling."
       },
       "weld": {
         "title": "Payvand chok nazorati",
         "problem": "Payvand sifati tanlab tekshiriladi, shuning uchun yomon choklar yig‘uvga yetib boradi.",
         "how": "Har bir chok suratga olinib tasniflanadi; shubhalilari odamga yuboriladi.",
-        "kpi": "1 000 chokka nuqsonlar, qayta ishlash xarajati"
+        "kpi": "1 000 chokka nuqsonlar, qayta ishlash xarajati",
+        "example": "Yaxshi va yomon chok rasmini yuklang va «clean weld, porous weld, cracked weld» deb yozing."
       },
       "dimensions": {
         "title": "O‘lchamlarni o‘lchash",
         "problem": "Detallar kichik tanlovda shtangensirkul bilan qo‘lda o‘lchanadi.",
         "how": "Kalibrlangan kamera har bir detalning uzunligi, diametri yoki tirqishini kontaktsiz o‘lchaydi.",
-        "kpi": "o‘lchash vaqti, chegaradan chiqqanlar"
+        "kpi": "o‘lchash vaqti, chegaradan chiqqanlar",
+        "example": "Shishalar kadrini oching va detalni bosing. Kalibrlangan kamera aynan shu konturni millimetrga aylantiradi."
       },
       "packaging": {
         "title": "Qadoq butunligi",
         "problem": "Ezilgan qutilar, yirtilgan plyonka va ochiq qopqoqlar zavoddan chiqib ketadi.",
         "how": "Liniya oxiridagi kameralar paletlashdan oldin har bir qadoqni tekshiradi.",
-        "kpi": "shikastlangan qadoq ulushi, mijoz da’volari"
+        "kpi": "shikastlangan qadoq ulushi, mijoz da’volari",
+        "example": "Non rasmini oching, so‘ng o‘z sinflaringizni yozing, masalan «sealed pack, torn pack, crushed pack»."
       },
       "conveyorCount": {
         "title": "Konveyerda sanash",
         "problem": "Ishlab chiqarish qo‘lda yoki bir-biriga tegib turgan mahsulotlarni o‘tkazib yuboradigan datchiklar bilan sanaladi.",
         "how": "Ko‘rish tizimi chiziqdan o‘tgan mahsulotlarni turi bo‘yicha sanaydi va soatlik hajmni xabar qiladi.",
-        "kpi": "sanash aniqligi, OEE uchun ma’lumotlar"
+        "kpi": "sanash aniqligi, OEE uchun ma’lumotlar",
+        "example": "Konveyer videosini oching: chiziqdan o‘tgan shishalar sanaladi. Chiziqni mahsulotingiz o‘tadigan joyga chizing."
       },
       "machineZone": {
         "title": "Dastgohlar atrofidagi xavfli zonalar",
         "problem": "Dastgohlar ishlayotganda odamlar press, robot yoki konveyer hududiga kirib qoladi.",
         "how": "Dastgoh atrofida zona chiziladi; kirish signal beradi yoki PLC orqali dastgohni sekinlashtiradi.",
-        "kpi": "haftasiga zona buzilishlari, xavfli vaziyatlar"
+        "kpi": "haftasiga zona buzilishlari, xavfli vaziyatlar",
+        "example": "Ombor videosini oching: zonaga kirgan odam signalni qizil qiladi. Zonani dastgohingiz atrofiga chizing."
       },
       "ppe": {
         "title": "SHHVga rioya qilish",
         "problem": "Kaska, nimcha va qo‘lqoplar faqat audit paytida tekshiriladi.",
         "how": "Kirish va ish joylaridagi kameralar SHHV yo‘qligini aniqlab, smena boshlig‘iga rasm yuboradi.",
-        "kpi": "hudud va smena bo‘yicha rioya darajasi"
+        "kpi": "hudud va smena bo‘yicha rioya darajasi",
+        "example": "Kaska kadrini oching: har bir ishchida kaska va jilet tekshiriladi. «gloves» yoki «goggles» qo‘shing."
       },
       "gauges": {
         "title": "Analog manometr va hisoblagichlarni o‘qish",
         "problem": "Kimdir zavod bo‘ylab yurib bosim, harorat va hisoblagich ko‘rsatkichlarini yozib chiqadi.",
         "how": "Arzon kameralar shkala va hisoblagichlarni o‘qiydi, qiymatlarni avtomatik yozadi, chegaradan chiqsa ogohlantiradi.",
-        "kpi": "tejalgan aylanishlar, chegaradan chiqish ogohlantirishlari"
+        "kpi": "tejalgan aylanishlar, chegaradan chiqish ogohlantirishlari",
+        "example": "Raqamli hisoblagich rasmini yuklang: matnni aniqlash ko‘rsatkichlarni chiqarib oladi."
       },
       "fabric": {
         "title": "Mato nuqsonlarini aniqlash",
         "problem": "Teshik, dog‘ va uzilgan iplar kech, bichishdan keyin seziladi.",
         "how": "Dastgoh yoki nazorat stoli ustidagi kameralar nuqsonlarni belgilaydi va o‘ramdagi joyini yozadi.",
-        "kpi": "100 m ga nuqsonlar, mato chiqindisi"
+        "kpi": "100 m ga nuqsonlar, mato chiqindisi",
+        "example": "Matoning yaqindan olingan rasmini yuklang va «clean fabric, hole, stain, broken thread» deb yozing."
       },
       "seams": {
         "title": "Chok va tikuv nazorati",
         "problem": "Tushib qolgan qadamlar va qiyshiq choklar yakuniy nazoratda aniqlanadi yoki umuman aniqlanmaydi.",
         "how": "Kiyimlar postda suratga olinadi; nosoz choklar keyingi operatsiyadan oldin belgilanadi.",
-        "kpi": "ikkinchi nav ulushi, qayta ishlash"
+        "kpi": "ikkinchi nav ulushi, qayta ishlash",
+        "example": "Kiyim rasmini yuklang va chokni bosing: kontur tekshiriladigan joy qanday ajratilishini ko‘rsatadi."
       },
       "shade": {
         "title": "Rang va tusni moslash",
         "problem": "Partiyalar orasidagi tus farqi sex chiroqlari ostida ko‘z bilan baholanadi.",
         "how": "Nazoratli yoritishdagi kamera har bir partiyani tasdiqlangan namuna bilan solishtiradi.",
-        "kpi": "tus bo‘yicha shikoyatlar, qayta bo‘yash partiyalari"
+        "kpi": "tus bo‘yicha shikoyatlar, qayta bo‘yash partiyalari",
+        "example": "Bir xil matoning ikki rasmini yuklang va ranglarni solishtirish uchun «light blue fabric, dark blue fabric» deb yozing."
       },
       "garmentCount": {
         "title": "Dona va to‘plamlarni sanash",
         "problem": "Ishbay hisob-kitoblar bahsli bo‘ladi va qo‘lda tekshiriladi.",
         "how": "Kameralar har bir postda tayyor donalarni sanab, ish haqi hisobotiga uzatadi.",
-        "kpi": "sanash bo‘yicha bahslar, ma’muriy soatlar"
+        "kpi": "sanash bo‘yicha bahslar, ma’muriy soatlar",
+        "example": "Konveyer videosini oching va lenta bo‘ylab chiziq chizing: undan o‘tgan har bir buyum sanaladi."
       },
       "binPicking": {
         "title": "Idishdan detal olish (bin picking)",
         "problem": "Robotlar idishda tartibsiz yotgan detallarni ola olmaydi, shuning uchun liniyani odam ta’minlaydi.",
         "how": "3D ko‘rish har bir detal va uning holatini topib, robotga xavfsiz ushlash nuqtasini beradi.",
-        "kpi": "soatiga olishlar, muvaffaqiyatli olish ulushi"
+        "kpi": "soatiga olishlar, muvaffaqiyatli olish ulushi",
+        "example": "Shishalar kadrini oching va bittasini bosing: niqob robot ushlaydigan joydir."
       },
       "cobotSafety": {
         "title": "Kollaborativ robot yacheykasi xavfsizligi",
         "problem": "To‘siqlar ishni sekinlashtiradi, ularsiz esa odamlar robotlarga juda yaqinlashadi.",
         "how": "Ko‘rish tizimi yacheyka atrofidagi odamlarni kuzatadi va kimdir yaqinlashsa robotni sekinlashtiradi yoki to‘xtatadi.",
-        "kpi": "to‘xtashlar, sikl vaqti"
+        "kpi": "to‘xtashlar, sikl vaqti",
+        "example": "Ishchilar videosini oching va robot katagi atrofiga zona chizing: kirgan odam signal beradi."
       },
       "partPose": {
         "title": "Olib-qo‘yish uchun detal holati",
         "problem": "Moslamalar har bir detalni aynan bir xil joyda ushlab turishi kerak.",
         "how": "Kamera har bir detalni topib, robot yo‘lini tuzatadi — moslamalar soddaroq bo‘lishi mumkin.",
-        "kpi": "qayta sozlash vaqti, moslama narxi"
+        "kpi": "qayta sozlash vaqti, moslama narxi",
+        "example": "Stol ustidagi detallar rasmini yuklang: chuqurlik xaritasi qaysi detal eng baland va olishga qulay ekanini ko‘rsatadi."
       },
       "dock": {
         "title": "Rampa va palletlar monitoringi",
         "problem": "Yuk mashinalari qancha kutishi yoki qancha pallet yuklangani hech kimga ma’lum emas.",
         "how": "Kameralar kirgan-chiqqan palletlarni sanaydi va har bir mashinaning rampadagi vaqtini o‘lchaydi.",
-        "kpi": "rampadagi vaqt, yuklash xatolari"
+        "kpi": "rampadagi vaqt, yuklash xatolari",
+        "example": "Ombor videosini oching: odamlar va yuk ko‘targich dok hududida harakatlanganda kuzatiladi."
       },
       "forkliftProximity": {
         "title": "Yuklagich va piyoda ogohlantirishlari",
         "problem": "Yuklagich va odamlar o‘rtasidagi xavfli vaziyatlar kimdir jarohat olmaguncha qayd etilmaydi.",
         "how": "Ko‘rish tizimi yuklagich yo‘laklaridagi odamlarni aniqlab, haydovchi va rahbarni ogohlantiradi.",
-        "kpi": "zonalar bo‘yicha haftalik xavfli vaziyatlar"
+        "kpi": "zonalar bo‘yicha haftalik xavfli vaziyatlar",
+        "example": "Ombor videosini oching: yuk ko‘targich oldidagi yo‘lak — zona; ichidagi odam uni qizil qiladi."
       },
       "parcelSize": {
         "title": "Posilkalar o‘lchamini aniqlash",
         "problem": "Posilka o‘lchamlari qo‘lda kiritiladi, shuning uchun yetkazish noto‘g‘ri hisoblanadi.",
         "how": "Chuqurlik kamerasi konveyer yoki stoldagi har bir posilka o‘lchamini o‘lchaydi.",
-        "kpi": "hisob xatolari, posilkaga soniyalar"
+        "kpi": "hisob xatolari, posilkaga soniyalar",
+        "example": "Stol ustidagi posilka rasmini yuklang: chuqurlik xaritasi keyin chuqurlik kamerasi o‘lchaydigan shaklni ko‘rsatadi."
       },
       "scanTunnel": {
         "title": "Shtrix-kod skanerlash tunneli",
         "problem": "Ishchilar har bir qutini qo‘lda skanerlaydi, shikastlangan yorliqlar liniyani to‘xtatadi.",
         "how": "Bir nechta kamera harakatlanayotgan qutidagi har bir shtrix-kodni istalgan tomondan o‘qiydi.",
-        "kpi": "o‘qish darajasi, qo‘lda skanerlashlar"
+        "kpi": "o‘qish darajasi, qo‘lda skanerlashlar",
+        "example": "Kodlar varag‘ini oching: QR, EAN va DataMatrix kodlari skaner tunnelidagidek bir yo‘la o‘qiladi."
       },
       "damage": {
         "title": "Qabulda shikastlangan yuk",
         "problem": "Shikast yetkazib beruvchining haydovchisi ketgandan keyin seziladi.",
         "how": "Kelgan har bir pallet suratga olinib shikastga tekshiriladi, rasmlar dalil sifatida saqlanadi.",
-        "kpi": "yutilgan da’volar, qabul vaqti"
+        "kpi": "yutilgan da’volar, qabul vaqti",
+        "example": "Mashina rasmini oching va «toza, shikastlangan, iflos»ni solishtiring. Qabul qilish joyida paddonni suratga oling."
       },
       "footfall": {
         "title": "Tashriflar va konversiya",
         "problem": "Do‘konlar savdosini biladi, lekin necha kishi kirganini bilmaydi.",
         "how": "Kirish kameralari tashrif buyuruvchilarni soatlar bo‘yicha sanaydi, yuzlarni saqlamaydi.",
-        "kpi": "tashriflar, konversiya, soatiga xodimlar"
+        "kpi": "tashriflar, konversiya, soatiga xodimlar",
+        "example": "Ko‘cha videosini oching: chiziqdan o‘tgan odamlar kirish va chiqish bo‘yicha sanaladi. Chiziqni eshigingiz bo‘ylab chizing."
       },
       "queues": {
         "title": "Navbat uzunligi ogohlantirishlari",
         "problem": "Mijozlar boshqa kassa ochilishidan oldin uzun navbatdan ketib qoladi.",
         "how": "Ko‘rish tizimi kutayotganlarni sanaydi va navbat chegaradan oshsa xodimlarga xabar beradi.",
-        "kpi": "o‘rtacha kutish, tashlab ketilgan navbatlar"
+        "kpi": "o‘rtacha kutish, tashlab ketilgan navbatlar",
+        "example": "Ko‘cha videosini oching: belgilangan hudud kutayotganlarni va kutish vaqtini sanaydi. Navbat chegarasini 3 ga qo‘ying."
       },
       "shelves": {
         "title": "Javonlardagi mavjudlik",
         "problem": "Bo‘sh javonlar kuniga bir necha marta aylanib chiqib aniqlanadi.",
         "how": "Kameralar yoki telefon rasmlari bo‘shliqlar va noto‘g‘ri joylashuvni topib, to‘ldirish vazifasini yaratadi.",
-        "kpi": "tovar yo‘qligi soatlari, planogrammaga rioya"
+        "kpi": "tovar yo‘qligi soatlari, planogrammaga rioya",
+        "example": "Ombor rasmini oching va «cardboard box»ni sanang. Javonni suratga olib, «bottle» yoki «pack»ni sanang."
       },
       "perimeter": {
         "title": "Perimetr va ishdan keyingi kirishlar",
         "problem": "Qo‘riqchilar o‘nlab ekranni kuzatadi, signallar mushuk va soyalarga ham chalinadi.",
         "how": "Signal faqat belgilangan zonaga odam yoki transport kirganda chalinadi.",
-        "kpi": "tunda soxta signallar, javob vaqti"
+        "kpi": "tunda soxta signallar, javob vaqti",
+        "example": "Ishchilar videosini oching va ishdan keyin hech kim bo‘lmasligi kerak bo‘lgan zonani chizing."
       },
       "privacy": {
         "title": "Maxfiylikni saqlaydigan video",
         "problem": "Videoda yuzlar ko‘ringani uchun uni ulashib yoki saqlab bo‘lmaydi.",
         "how": "Video obyektdan chiqishidan oldin yuzlar avtomatik xiralashtiriladi.",
-        "kpi": "ma’lumotlar qoidalariga rioya"
+        "kpi": "ma’lumotlar qoidalariga rioya",
+        "example": "Ko‘cha videosini oching: har bir yuz jonli xiralashtiriladi. Kameralaringizdan eksport uchun pikselga o‘ting."
       },
       "vehicleCount": {
         "title": "Transportni sanash va tasniflash",
         "problem": "Transport va avtoturargoh hisobi yiliga bir necha kun qo‘lda olinadi.",
         "how": "Kameralar avtomobil, yuk mashinasi va avtobuslarni yo‘nalish va soat bo‘yicha yil bo‘yi sanaydi.",
-        "kpi": "tur bo‘yicha soatiga transport"
+        "kpi": "tur bo‘yicha soatiga transport",
+        "example": "Yo‘l videosini oching: chiziqdan o‘tgan mashinalar yo‘nalish bo‘yicha sanaladi. Chiziqni o‘z yo‘lingizga chizing."
       },
       "plates": {
         "title": "Davlat raqamini aniqlash",
         "problem": "Darvoza xodimlari raqamlarni yozib, ruxsatnomalarni ko‘z bilan tekshiradi.",
         "how": "Raqamlar darvozada o‘qiladi va ruxsat ro‘yxati bilan avtomatik solishtiriladi.",
-        "kpi": "bitta mashinaga darvoza vaqti, ruxsatsiz kirishlar"
+        "kpi": "bitta mashinaga darvoza vaqti, ruxsatsiz kirishlar",
+        "example": "Yashil «Jiguli»ni oching: raqam topiladi, o‘qiladi va Toshkent shahri deb aniqlanadi."
       },
       "driverFatigue": {
         "title": "Haydovchi va operator charchog‘i",
         "problem": "Yuk mashinasi, avtobus va yuklagichdagi uzoq smenalar mikrouyqu tufayli avariyalarga olib keladi.",
         "how": "Kabinadagi kamera ko‘z yumilishi va esnashni kuzatib, haydovchi va dispetcherni ogohlantiradi.",
-        "kpi": "1 000 km ga charchoq ogohlantirishlari, hodisalar"
+        "kpi": "1 000 km ga charchoq ogohlantirishlari, hodisalar",
+        "example": "Haydovchi videosini oching: ko‘z yumish va esnash o‘lchanadi. Veb-kamerada sinab, ko‘zingizni yuming."
       },
       "waybills": {
         "title": "Yo‘l varaqasi va hisob-fakturalarni kiritish",
         "problem": "Xodimlar o‘zbek, rus va ingliz tillaridagi hisob-faktura va yo‘l varaqalarini qayta teradi.",
         "how": "OCR hujjatlarni o‘qib, 1C yoki ERP’dagi maydonlarni to‘ldiradi, odam esa tasdiqlaydi.",
-        "kpi": "hujjatga daqiqalar, terish xatolari"
+        "kpi": "hujjatga daqiqalar, terish xatolari",
+        "example": "Hisob-fakturani oching: butun matn brauzerda o‘qiladi. O‘z yuk xatingizni suratga olib solishtiring."
       },
       "grading": {
         "title": "Meva va sabzavotlarni navlash",
         "problem": "Mahsulot qo‘lda saralanadi, shuning uchun navlar smenadan smenaga farq qiladi.",
         "how": "Kameralar har bir donani o‘lcham, rang va dog‘lar bo‘yicha navlab, kerakli yo‘lakka yo‘naltiradi.",
-        "kpi": "navlash aniqligi, saralash unumdorligi"
+        "kpi": "navlash aniqligi, saralash unumdorligi",
+        "example": "Non rasmini oching, so‘ng mahsulotingiz uchun sinflarni yozing, masalan «ripe tomato, green tomato, rotten tomato»."
       },
       "livestock": {
         "title": "Chorva mollarini sanash",
         "problem": "Hayvonlar darvoza va qo‘ralarda qo‘lda sanaladi.",
         "how": "Kameralar darvozadan o‘tgan hayvonlarni sanaydi va har bir qo‘radagi bosh sonini kuzatadi.",
-        "kpi": "sanash aniqligi, mehnat soatlari"
+        "kpi": "sanash aniqligi, mehnat soatlari",
+        "example": "Qo‘ra yoki darvoza rasmini yuklang va detektor topgan hayvonlarni sanang."
       },
       "bakery": {
         "title": "Non mahsulotlari sifati",
         "problem": "Kuygan yoki chala pishgan mahsulotlar pech oxirida ko‘z bilan ajratiladi.",
         "how": "Kamera pechdan chiqayotgan har bir mahsulotni rang va shakli bo‘yicha baholaydi.",
-        "kpi": "chiqindi ulushi, shikoyatlar"
+        "kpi": "chiqindi ulushi, shikoyatlar",
+        "example": "Non rasmini oching: «yangi, kuygan, mog‘orlagan» baholanadi. Tandirdan chiqqan patnisni suratga oling."
       },
       "falls": {
         "title": "Parvarish muassasalarida yiqilishni aniqlash",
         "problem": "Tunda yiqilish soatlab sezilmay qolishi mumkin.",
         "how": "Poza baholash yiqilishni aniqlab, shaxsni aniqlash mumkin bo‘lgan videoni yozmasdan xodimlarni ogohlantiradi.",
-        "kpi": "yordam yetib kelish vaqti"
+        "kpi": "yordam yetib kelish vaqti",
+        "example": "Yotgan erkak videosini oching: polda bir necha soniyadan keyin ogohlantirish chalinadi."
+      },
+      "stockCount": {
+        "title": "Tovar va paddonlarni sanash",
+        "problem": "Tovar oyiga bir marta qo‘lda sanaladi va ertasi kuniyoq raqamlar noto‘g‘ri bo‘ladi.",
+        "how": "Telefon rasmi yoki kamera qutilar, qoplar yoki paddonlarni nomi bo‘yicha, o‘qitishsiz sanaydi.",
+        "kpi": "sanash aniqligi, inventarizatsiyaga ketadigan soatlar",
+        "example": "Ombor rasmini oching va «cardboard box, cable reel» deb yozing: har biri raqamlanadi va sanaladi."
+      },
+      "bottleCount": {
+        "title": "Rasm bo‘yicha mahsulot sanash",
+        "problem": "Smena oxirida mahsulot sanalmaydi, taxmin qilinadi.",
+        "how": "Liniya ustidagi kamera har bir rasmda yoki daqiqada mahsulotni turlari bo‘yicha sanaydi.",
+        "kpi": "soatiga dona, sanash xatolari",
+        "example": "Konveyer kadrini oching va «bottle»ni sanang. Ba’zilari o‘tkazib yuborilsa, chegarani pasaytiring."
+      },
+      "fireWatch": {
+        "title": "Olov va tutun haqida erta ogohlantirish",
+        "problem": "Ombor baland tomidagi tutun datchiklari kech ishlaydi, ochiq maydonlarda esa umuman yo‘q.",
+        "how": "Mavjud kameralar olov va tutunni kuzatadi va faqat bir nechta tekshiruv rozi bo‘lganda signal beradi.",
+        "kpi": "signalgacha vaqt, oyiga yolg‘on signallar",
+        "example": "Yong‘in videosini oching: signalga ketma-ket bir nechta tekshiruv kerak. Keyin quyosh botishini yoqing: signal yo‘q."
+      },
+      "loneWorker": {
+        "title": "«Ishchi polda» ogohlantirishi",
+        "problem": "Kechasi yolg‘iz ishlayotgan odam jarohatlanib, uni kimdir ko‘rguncha soatlab yotishi mumkin.",
+        "how": "Tana holatini kuzatish polda yotib turmayotgan odamni sezadi va smena boshlig‘ini ogohlantiradi.",
+        "kpi": "yordamgacha vaqt, aniqlangan holatlar",
+        "example": "Yotgan erkak videosini oching va 4 s qo‘ying; sinash uchun veb-kamera oldida polga yoting."
+      },
+      "stationUse": {
+        "title": "Ish joylari bandligi",
+        "problem": "Har bir ish joyi yoki dastgoh smenaning qancha qismida haqiqatan band ekanini hech kim bilmaydi.",
+        "how": "Har bir joy ustidagi zonalar kun bo‘yi bandlik, tashriflar va bo‘sh turishni o‘lchaydi.",
+        "kpi": "joylar bo‘yicha band vaqt %, bo‘sh soatlar",
+        "example": "Ombor videosini oching: uchta zona har biri vaqtning qancha qismida band ekanini ko‘rsatadi."
+      },
+      "loadingBays": {
+        "title": "Yuklash doklari bandligi",
+        "problem": "Ba’zi doklar bo‘sh turganda yuk mashinalari darvoza oldida kutadi.",
+        "how": "Har bir dok — zona: band vaqt va bo‘sh doklar jonli va kun bo‘yicha ko‘rinadi.",
+        "kpi": "yuk mashinalari kutish vaqti, doklar bandligi",
+        "example": "Yo‘l videosini oching: har bir yo‘lak dok kabi ishlaydi, bandlik vaqti va tashriflarni ko‘rsatadi."
+      },
+      "counterStaffing": {
+        "title": "Peshtaxta va kassalardagi xodimlar",
+        "problem": "Xodim boshqa joyda bo‘lganda mijozlar bo‘sh peshtaxta oldida turadi.",
+        "how": "Har bir peshtaxta ortidagi zonalar u qachon band ekanini ko‘rsatadi va gavjum peshtaxta bo‘sh qolsa ogohlantiradi.",
+        "kpi": "xodimsiz daqiqalar, navbatdagi vaqt",
+        "example": "Ko‘cha videosini oching va xodimlar turishi kerak bo‘lgan zonalarni qayta chizing: bo‘sh peshtaxtalar bo‘sh ko‘rinadi."
+      },
+      "unattendedBags": {
+        "title": "Egasiz sumkalar",
+        "problem": "Operatorlar qoldirilgan sumka uchun har bir ekranni kuzata olmaydi.",
+        "how": "Belgilangan vaqtdan ko‘p yonida hech kim yo‘q turgan sumka surat bilan signal beradi.",
+        "kpi": "aniqlash vaqti, kuniga signallar",
+        "example": "Chamadon videosini oching: yonida hech kim yo‘q holda turadi va 5 s dan keyin signal chalinadi."
+      },
+      "footageSearch": {
+        "title": "Yozuvlardan tavsif bo‘yicha qidirish",
+        "problem": "Bir kunlik yozuvdan bitta hodisani topish soatlab aylantirishni talab qiladi.",
+        "how": "Nima qidirayotganingizni yozing, masalan «oq furgon», va mos lahzalarga o‘ting.",
+        "kpi": "qidiruvga daqiqalar, topilgan hodisalar",
+        "example": "Yo‘l videosini oching va «a red bus» deb qidiring: vaqt shkalasi mos lahzalarga o‘tadi."
+      },
+      "gateAccess": {
+        "title": "Davlat raqami bo‘yicha kirish",
+        "problem": "Qo‘riqchilar raqamlarni daftarga yozadi va shlagbaumni qo‘lda ochadi.",
+        "how": "Raqamlar shlagbaumda o‘qiladi, ruxsat va taqiq ro‘yxatlari bilan solishtiriladi va surat bilan yoziladi.",
+        "kpi": "o‘tish vaqti, ro‘yxatda yo‘q kirishlar",
+        "example": "Qizil «Jiguli»ni oching va ro‘yxatga «01 H 728 VB» qo‘shing: raqam moslik sifatida qizil bo‘ladi."
+      },
+      "guestCheckin": {
+        "title": "Pasport bo‘yicha mehmonni joylashtirish",
+        "problem": "Administratorlar pasport ma’lumotlarini qo‘lda kiritadi, xatolar va peshtaxta oldida navbat bilan.",
+        "how": "Pasport sahifasi suratga olinadi, mashinada o‘qiladigan zona esa formani to‘ldiradi, buni nazorat raqamlari tasdiqlaydi.",
+        "kpi": "joylashtirish vaqti, kiritish xatolari",
+        "example": "Pasport namunasini oching: ism, raqam va sanalar o‘qiladi, nazorat raqamlari esa o‘qishni tasdiqlaydi."
+      },
+      "kycOnboarding": {
+        "title": "Rasmiylashtirishda ID-kartani o‘qish",
+        "problem": "Xodim ID ma’lumotlarini tizimga ko‘chirib yozguncha mijozlar kutadi.",
+        "how": "ID-kartaning orqa tomoni joyida o‘qiladi, har bir maydon saqlashdan oldin tekshiriladi.",
+        "kpi": "rasmiylashtirish daqiqalari, rad etilgan arizalar",
+        "example": "ID-karta namunasini oching, so‘ng yaxshi yorug‘likda ID-kartaning orqa tomonini suratga oling."
+      },
+      "careHome": {
+        "title": "Qariyalar uylarida yiqilish ogohlantirishi",
+        "problem": "Kechasi yiqilgan yashovchi ertalabki aylanishgacha kutishi mumkin.",
+        "how": "Tana holatini kuzatish yiqilishni yoki qimirlamay yotgan odamni sezadi va tungi hamshirani yuzlarni yozmasdan ogohlantiradi.",
+        "kpi": "yiqilgandan keyin yordamgacha vaqt",
+        "example": "Yerda yotgan odam videosini oching, so‘ng butun tanangiz ko‘rinadigan qilib veb-kamera oldida yiqilib ko‘ring."
+      },
+      "livestockCount": {
+        "title": "Rasm bo‘yicha podani sanash",
+        "problem": "Darvozada qo‘y yoki sigirlarni ko‘z bilan sanash uzoq va bahsli.",
+        "how": "Rasm yoki dron surati nomi bo‘yicha («sheep», «cow») sanaladi, har bir hayvon raqamlanadi.",
+        "kpi": "sanash aniqligi, sanashga vaqt",
+        "example": "Podangiz rasmini yuklang va «sheep» yoki «cow» deb yozing: har bir hayvon raqamlanadi."
       }
-    }
+    },
+    "example": "Misol",
+    "openExample": "Misolni ochish",
+    "tryOwn": "O‘z rasmim yoki videom bilan sinash"
   },
   "code": {
     "eyebrow": "Bepul kod",
@@ -1743,7 +1968,7 @@
     "rows": [
       {
         "topic": "Sinab ko‘rish",
-        "us": "Brauzeringizda 24 ta jonli demo, namunalar yoki o‘z kamerangizda, hech qanday qo‘ng‘iroqsiz.",
+        "us": "Brauzeringizda 27 ta jonli demo, namunalar yoki o‘z kamerangizda, hech qanday qo‘ng‘iroqsiz.",
         "them": "Demo faqat sotuvchilar bilan uchrashuvdan keyin, ko‘pincha yozib olingan video.",
         "mark": "no"
       },
@@ -1948,7 +2173,7 @@
     "useCases": "Zavod va do‘konlar uchun kompyuter ko‘rishi misollari",
     "services": "O‘zbekistonda kompyuter ko‘rishi xizmatlari",
     "pilot": "Kameralaringizda ikki haftalik videoanalitika piloti",
-    "code": "24 ta kompyuter ko‘rishi demosining bepul kodi",
+    "code": "27 ta kompyuter ko‘rishi demosining bepul kodi",
     "openSource": "Ochiq kodli kompyuter ko‘rishi vositalari",
     "about": "Nazar Vision haqida",
     "contact": "Aloqa: bepul imkoniyat tekshiruvi",

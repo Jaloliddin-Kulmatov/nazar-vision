@@ -33,7 +33,8 @@ export default function UseCasesPage({ params }: PageProps<"/[locale]/use-cases"
     kpi: t(`items.${u.id}.kpi`),
     effort: u.effort,
     effortLabel: t(`effort.${u.effort}`),
-    demo: u.demo ? { slug: u.demo, title: d(`${u.demo}.title`) } : undefined,
+    example: t(`items.${u.id}.example`),
+    demo: u.demo ? { slug: u.demo, title: d(`${u.demo}.title`), sample: u.sample } : undefined,
   }));
   const industries = industryIds
     .map((id) => ({ id, name: ind(`${id}.name`), count: useCases.filter((u) => u.industry === id).length }))
@@ -53,6 +54,9 @@ export default function UseCasesPage({ params }: PageProps<"/[locale]/use-cases"
             kpi: t("kpi"),
             tryDemo: t("tryDemo"),
             count: t.raw("count") as string,
+            example: t("example"),
+            openExample: t("openExample"),
+            tryOwn: t("tryOwn"),
           }}
         />
         <p className="mt-8 text-sm text-dim">{t("effortNote")}</p>

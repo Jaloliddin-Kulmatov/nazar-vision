@@ -24,7 +24,7 @@ export default function OgImage() {
             <div style={{ fontSize: 28, color: "#a5b3c8", marginTop: 24 }}>Safety alerts · counting · plates · quality checks</div>
           </div>
           <div style={{ display: "flex", gap: 12, fontSize: 22, alignItems: "center", height: 56, width: 600 }}>
-            {["24 live demos", "Free source code", "EN · UZ · RU"].map((x) => (
+            {["27 live demos", "Free source code", "EN · UZ · RU"].map((x) => (
               <div key={x} style={{ border: "2px solid #2a3a55", borderRadius: 999, padding: "8px 18px", color: "#ffc629", display: "flex", alignItems: "center", height: 48, whiteSpace: "nowrap", flexShrink: 0 }}>{x}</div>
             ))}
           </div>

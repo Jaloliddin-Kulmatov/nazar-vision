@@ -36,6 +36,9 @@ const demos: Record<DemoSlug, React.ComponentType> = {
   "fall-detection": dynamic(() => import("@/components/demos/FallDetection"), { ssr: false, loading: Loading }),
   "video-search": dynamic(() => import("@/components/demos/VideoSearch"), { ssr: false, loading: Loading }),
   "left-behind": dynamic(() => import("@/components/demos/LeftBehind"), { ssr: false, loading: Loading }),
+  "count-anything": dynamic(() => import("@/components/demos/CountAnything"), { ssr: false, loading: Loading }),
+  "id-reader": dynamic(() => import("@/components/demos/IdReader"), { ssr: false, loading: Loading }),
+  "zone-occupancy": dynamic(() => import("@/components/demos/ZoneOccupancy"), { ssr: false, loading: Loading }),
 };
 
 export default function DemoLoader({ slug }: { slug: DemoSlug }) {

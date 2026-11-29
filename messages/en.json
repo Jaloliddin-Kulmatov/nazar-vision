@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nazar Vision — Computer vision & robot perception for business",
-    "description": "Computer vision for factories, warehouses and shops in Uzbekistan: safety alerts, counting, number plates and quality checks. Try 24 live demos in your browser."
+    "description": "Computer vision for factories, warehouses and shops in Uzbekistan: safety alerts, counting, number plates and quality checks. Try 27 live demos in your browser."
   },
   "nav": {
     "solutions": "Solutions",
@@ -48,7 +48,7 @@
     },
     "stats": [
       {
-        "value": "24",
+        "value": "27",
         "label": "live demos, with sample videos"
       },
       {
@@ -163,7 +163,7 @@
     "scenes": {
       "title": "Pick a scene and watch a model work on it",
       "subtitle": "Each one opens a live demo already running on that clip. Then switch to your webcam or upload your own footage.",
-      "all": "All 24 demos",
+      "all": "All 27 demos",
       "items": {
         "safety-zone": "Warehouse with a forklift",
         "ppe-check": "Worker with a tablet",
@@ -610,122 +610,164 @@
       "object-detection": {
         "title": "Object detection",
         "short": "Find and label 80 types of everyday objects. Switch between a real-time model and a more accurate one.",
-        "business": "Basis for counting products, vehicles, tools or people, on a live camera or recorded video."
+        "business": "Basis for counting products, vehicles, tools or people, on a live camera or recorded video.",
+        "yours": "a photo or short clip of your site where people, vehicles or goods are clearly visible."
       },
       "people-counter": {
         "title": "Line counter",
         "short": "Draw a line and count people, cars or bottles crossing it in each direction.",
-        "business": "Footfall for shops and offices, traffic counts, and units passing on a conveyor."
+        "business": "Footfall for shops and offices, traffic counts, and units passing on a conveyor.",
+        "yours": "a top-down or high-angle clip of a doorway or conveyor, 30 seconds or more."
       },
       "face-anonymizer": {
         "title": "Face anonymiser",
         "short": "Detect faces and blur them automatically — privacy by design.",
-        "business": "GDPR-friendly analytics and footage sharing."
+        "business": "GDPR-friendly analytics and footage sharing.",
+        "yours": "any photo or clip with people; faces should be at least 20 pixels across."
       },
       "pose-estimation": {
         "title": "Pose estimation",
         "short": "Track 33 body keypoints to understand posture and motion.",
-        "business": "Ergonomics, fall detection, fitness and sports."
+        "business": "Ergonomics, fall detection, fitness and sports.",
+        "yours": "a clip where the whole body is in view, filmed from the side or front."
       },
       "hand-gestures": {
         "title": "Hand gestures",
         "short": "Recognise hand gestures and track 21 points per hand.",
-        "business": "Touchless kiosks and hygienic controls."
+        "business": "Touchless kiosks and hygienic controls.",
+        "yours": "your webcam, with one hand raised in front of it in good light."
       },
       "ocr": {
         "title": "Text recognition (OCR)",
         "short": "Read printed text from photos in English, Uzbek and Russian.",
-        "business": "Invoices, receipts, forms and labels."
+        "business": "Invoices, receipts, forms and labels.",
+        "yours": "a straight, well-lit photo of a document or label; text at least 20 pixels high."
       },
       "barcode-scanner": {
         "title": "Barcode & QR scanner",
         "short": "Read QR, EAN, Code 128, DataMatrix and more.",
-        "business": "Inventory, logistics and product traceability."
+        "business": "Inventory, logistics and product traceability.",
+        "yours": "a sharp photo of the barcode or QR code, filling at least a third of the picture."
       },
       "background-removal": {
         "title": "Background removal",
         "short": "Cut out people and products for clean catalogue photos.",
-        "business": "E-commerce product photos at scale."
+        "business": "E-commerce product photos at scale.",
+        "yours": "a product photo against any background."
       },
       "defect-check": {
         "title": "Zero-shot quality check",
         "short": "Type your own labels — e.g. “scratched” vs “clean” — and the model judges the image.",
-        "business": "Quick feasibility test for inspection before custom training."
+        "business": "Quick feasibility test for inspection before custom training.",
+        "yours": "one close photo of a good item and one of a faulty item, then type your own grades."
       },
       "depth-estimation": {
         "title": "Depth estimation",
         "short": "Estimate how far every pixel is from the camera, from one photo.",
-        "business": "Volume estimation, robotics and spatial analytics."
+        "business": "Volume estimation, robotics and spatial analytics.",
+        "yours": "a photo of a room, a shelf or objects on a table."
       },
       "safety-zone": {
         "title": "Danger zone alert",
         "short": "Mark an area next to a machine or forklift lane. An alarm fires the moment a person steps in.",
-        "business": "Worker safety near presses, robots, conveyors and forklift routes. Logs every breach with its duration."
+        "business": "Worker safety near presses, robots, conveyors and forklift routes. Logs every breach with its duration.",
+        "yours": "a fixed-camera clip of the area, filmed from above head height, at least 20 seconds long."
       },
       "ppe-check": {
         "title": "PPE check",
         "short": "Type what workers must wear: helmet, vest, gloves. The model finds each item and flags who is missing it.",
-        "business": "Safety compliance on factory floors, construction sites and warehouses, with no custom training for a first pilot."
+        "business": "Safety compliance on factory floors, construction sites and warehouses, with no custom training for a first pilot.",
+        "yours": "a photo of workers taken from 3 to 10 metres, with heads and torsos in view."
       },
       "fatigue-monitor": {
         "title": "Operator fatigue",
         "short": "Tracks eye closure, blinks and yawns on a face, and warns about drowsiness and microsleep.",
-        "business": "Truck, bus and forklift drivers, crane and control-room operators on long shifts."
+        "business": "Truck, bus and forklift drivers, crane and control-room operators on long shifts.",
+        "yours": "your webcam, face in view, as a driver or operator would sit."
       },
       "segment-anything": {
         "title": "Segment anything",
         "short": "Click any object to cut it out with a pixel-accurate mask, then measure or download it.",
-        "business": "Measuring parts and defects, building training data in minutes, and robot grasping."
+        "business": "Measuring parts and defects, building training data in minutes, and robot grasping.",
+        "yours": "a photo of the parts or products you want to measure or pick."
       },
       "movement-heatmap": {
         "title": "Movement heatmap",
         "short": "See where people or vehicles spend their time. The longer the video runs, the clearer the busy spots and empty corners.",
-        "business": "Store layout and product placement, warehouse aisle use, bottlenecks on the shop floor, where to put a new camera or sign."
+        "business": "Store layout and product placement, warehouse aisle use, bottlenecks on the shop floor, where to put a new camera or sign.",
+        "yours": "a fixed-camera clip of a shop floor or warehouse, a minute or longer."
       },
       "queue-dwell": {
         "title": "Queue and wait time",
         "short": "Mark a till, counter or doorway. See how many people wait there and for how long, with an alert when the queue gets too long.",
-        "business": "Open another till before customers leave, measure service time at banks and clinics, check how long trucks wait at a gate."
+        "business": "Open another till before customers leave, measure service time at banks and clinics, check how long trucks wait at a gate.",
+        "yours": "a high-angle clip of a till, counter or gate where people wait."
       },
       "vehicle-speed": {
         "title": "Vehicle speed",
         "short": "Two lines and a known distance turn any camera into a speed check. Each car gets its own km/h, and speeders are flagged.",
-        "business": "Speed control on factory and warehouse sites, residential streets and parking lots; traffic studies without radar."
+        "business": "Speed control on factory and warehouse sites, residential streets and parking lots; traffic studies without radar.",
+        "yours": "a fixed-camera clip of a road where you know the distance between two marks."
       },
       "image-enhance": {
         "title": "Image enhance",
         "short": "Make a small or blurry CCTV frame twice as large and sharper, then compare before and after with a slider.",
-        "business": "Readable details from old cameras, sharper evidence frames, better input for other models when the camera is far away."
+        "business": "Readable details from old cameras, sharper evidence frames, better input for other models when the camera is far away.",
+        "yours": "a small or blurry frame from your CCTV."
       },
       "scene-describe": {
         "title": "Ask about a photo",
         "short": "One model that describes a scene in words, lists the objects in it, finds anything you type and reads the text.",
-        "business": "Searchable camera archives, automatic incident notes, checking photos sent by field staff, and finding objects no detector was trained for."
+        "business": "Searchable camera archives, automatic incident notes, checking photos sent by field staff, and finding objects no detector was trained for.",
+        "yours": "any photo of your site; ask it to find a specific object."
       },
       "plate-reader": {
         "title": "Number plate reader (Uzbekistan)",
         "short": "Finds number plates in a photo and reads them, checks the Uzbek format, shows the region and flags plates from your list.",
-        "business": "Gates and barriers at warehouses, car parks and fuel stations, logging trucks in and out, stop-lists and allow-lists without a guard writing plates down."
+        "business": "Gates and barriers at warehouses, car parks and fuel stations, logging trucks in and out, stop-lists and allow-lists without a guard writing plates down.",
+        "yours": "a photo where the plate is at least 130 pixels wide, taken from the front or back."
       },
       "fire-smoke": {
         "title": "Fire and smoke alert",
         "short": "Watches a camera for flames and smoke. An alarm goes off only when several checks in a row agree, so a sunset or a lamp doesn't wake anyone.",
-        "business": "Early warning in warehouses, workshops, car parks and open storage, on the cameras already installed, before a smoke detector on a high ceiling reacts."
+        "business": "Early warning in warehouses, workshops, car parks and open storage, on the cameras already installed, before a smoke detector on a high ceiling reacts.",
+        "yours": "a clip from a camera that covers storage or a yard; it should stay quiet on normal footage."
       },
       "fall-detection": {
         "title": "Fall and person-down alert",
         "short": "Follows each person's body pose. Raises an alert when someone falls, and a softer one when someone lies on the floor and doesn't get up.",
-        "business": "Care homes, hospitals, lone workers in warehouses and plants, night shifts: help arrives in minutes, not when someone happens to walk past."
+        "business": "Care homes, hospitals, lone workers in warehouses and plants, night shifts: help arrives in minutes, not when someone happens to walk past.",
+        "yours": "a clip with the whole body in view; or step back from your webcam and sit or lie down."
       },
       "video-search": {
         "title": "Search video by text",
         "short": "Type what you are looking for, like “a white van” or “a person carrying a box”, and jump straight to the moments that match.",
-        "business": "Find an incident in hours of recordings in seconds: a delivery, a vehicle, a person in a red jacket. Nobody has to scrub through footage."
+        "business": "Find an incident in hours of recordings in seconds: a delivery, a vehicle, a person in a red jacket. Nobody has to scrub through footage.",
+        "yours": "a recording up to a few minutes long from one of your cameras."
       },
       "left-behind": {
         "title": "Left-behind object alert",
         "short": "Notices a bag, backpack or suitcase that has been set down with nobody near it, and raises an alert after the time you choose.",
-        "business": "Stations, airports, malls and bank halls: spot unattended bags quickly, and lost property, without an operator watching every screen."
+        "business": "Stations, airports, malls and bank halls: spot unattended bags quickly, and lost property, without an operator watching every screen.",
+        "yours": "a fixed-camera clip of a hall or platform where a bag is set down."
+      },
+      "count-anything": {
+        "title": "Count anything",
+        "short": "Type what to count, like “box”, “sack” or “bottle”, and every one in the photo is found, numbered and counted. No training needed.",
+        "business": "Stocktakes from a phone photo, pallets and sacks in a warehouse, bottles on a line, animals in a pen.",
+        "yours": "a photo of a shelf, pallet, conveyor or pen, then type what to count."
+      },
+      "id-reader": {
+        "title": "Passport and ID card reader",
+        "short": "Reads the machine-readable zone of passports and ID cards and proves the read with the official check digits. Runs in your browser.",
+        "business": "Hotel check-in, bank and telecom onboarding, car rental and HR: no retyping of passport data.",
+        "yours": "a flat, well-lit photo of the passport photo page or the back of an ID card."
+      },
+      "zone-occupancy": {
+        "title": "Zone occupancy and utilisation",
+        "short": "Draw zones over desks, counters, docks or parking bays. See which are free, how long each is busy and the share of time in use.",
+        "business": "Workstation and machine utilisation, staffed counters, loading bays, parking spaces, restaurant tables.",
+        "yours": "a fixed-camera clip of desks, counters, docks or parking bays; then draw a zone on each."
       }
     },
     "ui": {
@@ -833,7 +875,9 @@
         "suitcasePlatformVideo": "Suitcase on a platform",
         "luggageFloorVideo": "Luggage on the floor",
         "luggageOwnerVideo": "Owner with suitcase",
-        "manLyingVideo": "Man lying on the floor"
+        "manLyingVideo": "Man lying on the floor",
+        "passportSpecimen": "Specimen passport",
+        "idSpecimen": "Specimen ID card"
       },
       "style": "Style",
       "uploadMedia": "Upload photo or video",
@@ -1063,7 +1107,51 @@
       "searchIndexed": "{n} frames read in {s} s",
       "ownCamerasTitle": "Want this on your own cameras?",
       "ownCamerasText": "We set it up on your site in a two-week pilot and show you the accuracy on your own footage before you decide.",
-      "ownCamerasCta": "Request a pilot"
+      "ownCamerasCta": "Request a pilot",
+      "yoursTitle": "Try your own",
+      "examplesTitle": "Examples to try with this demo",
+      "countRun": "Count",
+      "countThreshold": "Confidence needed",
+      "countEvent": "Counted",
+      "countNote": "Write in English, one or a few words each, separated by commas. Lower the confidence if some items are missed.",
+      "idResult": "What was read",
+      "idNone": "No machine-readable zone found. Photograph the page flat, in good light, with the two or three lines of <<< at the bottom sharp.",
+      "idValid": "{format}: all check digits pass",
+      "idInvalid": "Read, but some check digits fail: retake the photo",
+      "idFields": {
+        "type": "Document",
+        "state": "Issued by",
+        "surname": "Surname",
+        "given": "Given names",
+        "number": "Number",
+        "nationality": "Nationality",
+        "birth": "Date of birth",
+        "sex": "Sex",
+        "expiry": "Expires"
+      },
+      "idChecks": {
+        "number": "number",
+        "birth": "birth date",
+        "expiry": "expiry",
+        "composite": "whole line"
+      },
+      "idHide": "Hide personal data",
+      "idHowTitle": "How it works",
+      "idHow": "Passports and ID cards carry two or three lines of capital letters and <<< at the bottom. Each key field ends with a check digit, so a correct read can be proven rather than guessed.",
+      "idPrivacy": "The photo is read in your browser and never uploaded. The samples are generated specimens, not real people.",
+      "occZone": "Zone {n}",
+      "occStart": "Zone busy",
+      "occEnd": "Zone free",
+      "occBusy": "busy",
+      "occFree": "free",
+      "occFreeOf": "of {n} zones free",
+      "occShareHint": "% of time in use since the clip started · number of visits",
+      "occStatus": "Zones",
+      "occZones": "Draw zones",
+      "occAdd": "Add zone",
+      "occClear": "Clear all",
+      "occDrawing": "Click corner {n} of 4 on the picture.",
+      "occHint": "Press “Add zone”, then click four corners: a desk, a counter, a dock or a parking bay. Up to six zones."
     },
     "card": {
       "video": "Video and webcam",
@@ -1391,7 +1479,7 @@
   },
   "useCases": {
     "eyebrow": "Use cases",
-    "title": "36 jobs cameras can do for your business",
+    "title": "50 jobs cameras can do for your business",
     "subtitle": "Concrete problems we see in factories, warehouses, shops and on the road, what a vision system does about them, and what to measure. Most start with a pilot of 2–4 weeks.",
     "all": "All",
     "count": "Showing {n} use cases",
@@ -1411,219 +1499,356 @@
         "title": "Assembly verification",
         "problem": "A missing screw, clip or cable is found only at final test, or by the customer.",
         "how": "A camera checks each unit at the station and confirms every part is present and in the right place.",
-        "kpi": "missed-part rate, rework hours"
+        "kpi": "missed-part rate, rework hours",
+        "example": "Open the warehouse clip and watch each object get a box. On your line, a missing part means a missing box."
       },
       "surface": {
         "title": "Surface defect inspection",
         "problem": "Scratches, dents and stains are judged by tired eyes, differently on every shift.",
         "how": "A model trained on your good and bad parts flags defects at line speed and saves an image of each.",
-        "kpi": "escape rate, false rejects, inspections per hour"
+        "kpi": "escape rate, false rejects, inspections per hour",
+        "example": "Open the car photo and compare “clean car, damaged car”. Type your own good and bad grades for your parts."
       },
       "fillLevel": {
         "title": "Fill level and cap check",
         "problem": "Under-filled bottles and loose caps slip through and come back as complaints.",
         "how": "Each container is measured as it passes; out-of-spec units trigger a reject gate.",
-        "kpi": "under-fill rate, giveaway volume"
+        "kpi": "under-fill rate, giveaway volume",
+        "example": "Open the bottles frame and click a bottle: it is cut out exactly, which is how fill height gets measured."
       },
       "labelCheck": {
         "title": "Label, date and batch code check",
         "problem": "A wrong label or an unreadable expiry date forces a recall.",
         "how": "OCR reads the printed text and compares it with the batch on the production order.",
-        "kpi": "mislabel incidents, recall risk"
+        "kpi": "mislabel incidents, recall risk",
+        "example": "Open the three-language invoice and read it in one go. Then photograph a label from your line."
       },
       "weld": {
         "title": "Weld and seam inspection",
         "problem": "Weld quality is checked by sampling, so bad joints reach assembly.",
         "how": "Every weld is imaged and classified; doubtful ones are routed to a person.",
-        "kpi": "defects found per 1,000 welds, rework cost"
+        "kpi": "defects found per 1,000 welds, rework cost",
+        "example": "Upload a photo of a good weld and a bad one and type “clean weld, porous weld, cracked weld”."
       },
       "dimensions": {
         "title": "Dimension measurement",
         "problem": "Parts are measured by hand with calipers on a small sample.",
         "how": "A calibrated camera measures length, diameter or gaps on every part without contact.",
-        "kpi": "measurement time, out-of-tolerance escapes"
+        "kpi": "measurement time, out-of-tolerance escapes",
+        "example": "Open the bottles frame and click a part. The outline is what a calibrated camera turns into millimetres."
       },
       "packaging": {
         "title": "Packaging integrity",
         "problem": "Crushed boxes, torn film and open flaps leave the plant.",
         "how": "Cameras at the end of the line check every pack before palletising.",
-        "kpi": "damaged-pack rate, customer claims"
+        "kpi": "damaged-pack rate, customer claims",
+        "example": "Open the bread photo, then type your own labels, e.g. “sealed pack, torn pack, crushed pack”."
       },
       "conveyorCount": {
         "title": "Conveyor counting",
         "problem": "Output is counted by hand or by sensors that miss touching items.",
         "how": "Vision counts units crossing a line, by product type, and reports output per hour.",
-        "kpi": "count accuracy, OEE input data"
+        "kpi": "count accuracy, OEE input data",
+        "example": "Open the conveyor clip: bottles crossing the line are counted. Draw the line where your product passes."
       },
       "machineZone": {
         "title": "Machine danger zones",
         "problem": "People step into press, robot or conveyor areas while machines run.",
         "how": "A zone is drawn around the machine; an entry raises an alarm or slows the machine via the PLC.",
-        "kpi": "zone breaches per week, near misses"
+        "kpi": "zone breaches per week, near misses",
+        "example": "Open the warehouse clip: walk into the zone and the alarm goes red. Draw the zone around your machine."
       },
       "ppe": {
         "title": "PPE compliance",
         "problem": "Hard hats, vests and gloves are checked only during audits.",
         "how": "Cameras at entrances and work areas flag missing PPE and send a photo to the shift lead.",
-        "kpi": "compliance rate by area and shift"
+        "kpi": "compliance rate by area and shift",
+        "example": "Open the hard-hat frame: each worker is checked for a helmet and vest. Add “gloves” or “goggles”."
       },
       "gauges": {
         "title": "Analog gauge and meter reading",
         "problem": "Someone walks the plant to write down pressure, temperature and meter readings.",
         "how": "Cheap cameras read dials and counters and log values automatically, with alerts on limits.",
-        "kpi": "rounds saved, out-of-range alerts"
+        "kpi": "rounds saved, out-of-range alerts",
+        "example": "Upload a photo of a meter or counter with digits; the text reader pulls the numbers out."
       },
       "fabric": {
         "title": "Fabric defect detection",
         "problem": "Holes, stains and broken yarns are spotted late, after cutting.",
         "how": "Cameras over the loom or inspection table flag defects and log their position on the roll.",
-        "kpi": "defects per 100 m, fabric waste"
+        "kpi": "defects per 100 m, fabric waste",
+        "example": "Upload a close photo of fabric and type “clean fabric, hole, stain, broken thread”."
       },
       "seams": {
         "title": "Seam and stitch inspection",
         "problem": "Skipped stitches and crooked seams are caught at final QC or not at all.",
         "how": "Garments are imaged at the station; faulty seams are flagged before the next operation.",
-        "kpi": "second-grade rate, rework"
+        "kpi": "second-grade rate, rework",
+        "example": "Upload a garment photo and click the seam: the outline shows how the area to inspect is isolated."
       },
       "shade": {
         "title": "Colour and shade matching",
         "problem": "Shade differences between batches are judged by eye under shop lights.",
         "how": "A controlled-light camera compares each batch with the approved reference.",
-        "kpi": "shade complaints, re-dye batches"
+        "kpi": "shade complaints, re-dye batches",
+        "example": "Upload two photos of the same fabric and type “light blue fabric, dark blue fabric” to compare shades."
       },
       "garmentCount": {
         "title": "Piece and bundle counting",
         "problem": "Piece-rate counts per worker are disputed and checked by hand.",
         "how": "Cameras count finished pieces per station and feed the payroll report.",
-        "kpi": "counting disputes, admin hours"
+        "kpi": "counting disputes, admin hours",
+        "example": "Open the conveyor clip and draw a line across the belt: every piece that crosses is counted."
       },
       "binPicking": {
         "title": "Bin picking",
         "problem": "Robots can’t pick parts that lie jumbled in a bin, so a person feeds the line.",
         "how": "3D vision finds each part and its pose and gives the robot a safe grasp point.",
-        "kpi": "picks per hour, pick success rate"
+        "kpi": "picks per hour, pick success rate",
+        "example": "Open the bottles frame and click one bottle: the mask is the grasp area a robot would use."
       },
       "cobotSafety": {
         "title": "Collaborative robot cell safety",
         "problem": "Fences slow work, but without them people get too close to robots.",
         "how": "Vision tracks people around the cell and slows or pauses the robot when someone comes near.",
-        "kpi": "stoppages, cycle time"
+        "kpi": "stoppages, cycle time",
+        "example": "Open the workers clip and draw a zone around the robot cell; anyone stepping in raises the alert."
       },
       "partPose": {
         "title": "Part position for pick-and-place",
         "problem": "Fixtures must hold every part in exactly the same place.",
         "how": "A camera locates each part and corrects the robot’s path, so fixtures can be simpler.",
-        "kpi": "changeover time, fixture cost"
+        "kpi": "changeover time, fixture cost",
+        "example": "Upload a photo of parts on a table: the depth map shows which part sits highest and easiest to pick."
       },
       "dock": {
         "title": "Dock and pallet monitoring",
         "problem": "Nobody knows how long trucks wait or how many pallets were loaded.",
         "how": "Cameras count pallets in and out and time each truck at the dock.",
-        "kpi": "dock time, loading errors"
+        "kpi": "dock time, loading errors",
+        "example": "Open the warehouse clip: people and the forklift are tracked as they move through the dock area."
       },
       "forkliftProximity": {
         "title": "Forklift–pedestrian alerts",
         "problem": "Near misses between forklifts and people go unreported until someone is hurt.",
         "how": "Vision detects people in forklift lanes and alerts the driver and the supervisor.",
-        "kpi": "near misses per week by zone"
+        "kpi": "near misses per week by zone",
+        "example": "Open the warehouse clip: the lane in front of the forklift is the zone; a person inside turns it red."
       },
       "parcelSize": {
         "title": "Parcel dimensioning",
         "problem": "Parcel sizes are typed in by hand, so shipping is billed wrongly.",
         "how": "A depth camera measures each parcel’s size on the conveyor or table.",
-        "kpi": "billing errors, seconds per parcel"
+        "kpi": "billing errors, seconds per parcel",
+        "example": "Upload a photo of a parcel on a table: the depth map shows its shape before a depth camera measures it."
       },
       "scanTunnel": {
         "title": "Barcode scan tunnel",
         "problem": "Workers scan each box by hand, and damaged labels stop the line.",
         "how": "Several cameras read every barcode on a moving box, from any side.",
-        "kpi": "read rate, manual scans"
+        "kpi": "read rate, manual scans",
+        "example": "Open the code sheet: QR, EAN and DataMatrix codes are all read at once, as in a scan tunnel."
       },
       "damage": {
         "title": "Damaged goods at receiving",
         "problem": "Damage is noticed after the supplier’s driver has left.",
         "how": "Every incoming pallet is photographed and checked for damage, with images saved as evidence.",
-        "kpi": "supplier claims won, receiving time"
+        "kpi": "supplier claims won, receiving time",
+        "example": "Open the car photo and compare “clean, damaged, dirty”. Photograph a pallet at your receiving door."
       },
       "footfall": {
         "title": "Footfall and conversion",
         "problem": "Shops know their sales, but not how many people walked in.",
         "how": "Entrance cameras count visitors in and out by hour, without storing faces.",
-        "kpi": "visitors, conversion rate, staffing per hour"
+        "kpi": "visitors, conversion rate, staffing per hour",
+        "example": "Open the street clip: people crossing the line are counted in and out. Draw the line across your door."
       },
       "queues": {
         "title": "Queue length alerts",
         "problem": "Customers leave long queues before anyone opens another till.",
         "how": "Vision counts people waiting and pings staff when a queue passes a limit.",
-        "kpi": "average wait, abandoned queues"
+        "kpi": "average wait, abandoned queues",
+        "example": "Open the street clip: the marked area counts people waiting and how long. Set the queue limit to 3."
       },
       "shelves": {
         "title": "Shelf availability",
         "problem": "Empty shelves are found by store walks a few times a day.",
         "how": "Cameras or phone photos spot gaps and wrong placements and create a restock task.",
-        "kpi": "out-of-stock hours, planogram compliance"
+        "kpi": "out-of-stock hours, planogram compliance",
+        "example": "Open the warehouse photo and count “cardboard box”. Photograph a shelf and count “bottle” or “pack”."
       },
       "perimeter": {
         "title": "Perimeter and after-hours intrusion",
         "problem": "Guards watch dozens of screens and alarms fire on cats and shadows.",
         "how": "Alarms trigger only when a person or vehicle enters a defined zone.",
-        "kpi": "false alarms per night, response time"
+        "kpi": "false alarms per night, response time",
+        "example": "Open the workers clip and draw the zone where nobody should be after hours."
       },
       "privacy": {
         "title": "Privacy-safe video",
         "problem": "Footage can’t be shared or stored because it shows faces.",
         "how": "Faces are blurred automatically before video leaves the site.",
-        "kpi": "compliance with data rules"
+        "kpi": "compliance with data rules",
+        "example": "Open the street clip: every face is blurred live. Switch to pixelate for your own CCTV export."
       },
       "vehicleCount": {
         "title": "Vehicle counting and classification",
         "problem": "Traffic and parking counts are done by hand on a few days a year.",
         "how": "Cameras count cars, trucks and buses by direction and hour, all year.",
-        "kpi": "vehicles per hour by type"
+        "kpi": "vehicles per hour by type",
+        "example": "Open the traffic clip: cars crossing the line are counted by direction. Draw the line on your road."
       },
       "plates": {
         "title": "Number plate recognition",
         "problem": "Gate staff write plates down and check passes by eye.",
         "how": "Plates are read at the gate and checked against the allowed list automatically.",
-        "kpi": "gate time per vehicle, unauthorised entries"
+        "kpi": "gate time per vehicle, unauthorised entries",
+        "example": "Open the green Lada: the plate is found, read and matched to Tashkent city."
       },
       "driverFatigue": {
         "title": "Driver and operator fatigue",
         "problem": "Long shifts on trucks, buses and forklifts lead to microsleep accidents.",
         "how": "An in-cab camera watches eye closure and yawning and warns the driver and dispatcher.",
-        "kpi": "fatigue alerts per 1,000 km, incidents"
+        "kpi": "fatigue alerts per 1,000 km, incidents",
+        "example": "Open the driver clip: blinks and yawns are measured. Try it on your webcam and close your eyes."
       },
       "waybills": {
         "title": "Waybill and invoice capture",
         "problem": "Staff retype invoices and waybills in Uzbek, Russian and English.",
         "how": "OCR reads the documents and fills the fields in 1C or your ERP for a person to confirm.",
-        "kpi": "minutes per document, typing errors"
+        "kpi": "minutes per document, typing errors",
+        "example": "Open the invoice: all text is read in your browser. Photograph one of your waybills and compare."
       },
       "grading": {
         "title": "Fruit and vegetable grading",
         "problem": "Produce is sorted by hand, so grades vary from shift to shift.",
         "how": "Cameras grade each item by size, colour and blemishes and steer it to the right lane.",
-        "kpi": "grading accuracy, sorting throughput"
+        "kpi": "grading accuracy, sorting throughput",
+        "example": "Open the bread photo, then type grades for your produce, e.g. “ripe tomato, green tomato, rotten tomato”."
       },
       "livestock": {
         "title": "Livestock counting",
         "problem": "Animals are counted by hand at gates and in pens.",
         "how": "Cameras count animals passing a gate and track headcount per pen.",
-        "kpi": "count accuracy, labour hours"
+        "kpi": "count accuracy, labour hours",
+        "example": "Upload a photo of a pen or a gate and count the animals the detector finds."
       },
       "bakery": {
         "title": "Baked goods quality",
         "problem": "Burnt or underbaked items are sorted out by eye at the end of the oven.",
         "how": "A camera grades each item by colour and shape as it leaves the oven.",
-        "kpi": "waste rate, complaints"
+        "kpi": "waste rate, complaints",
+        "example": "Open the bread photo: “fresh, burnt, mouldy” is scored. Photograph a tray straight from your oven."
       },
       "falls": {
         "title": "Fall detection in care settings",
         "problem": "A fall at night may go unnoticed for hours.",
         "how": "Pose estimation spots a fall and alerts staff, without recording identifiable video.",
-        "kpi": "time to assistance"
+        "kpi": "time to assistance",
+        "example": "Open the man-lying clip: after a few seconds on the floor a person-down alert fires."
+      },
+      "stockCount": {
+        "title": "Stock and pallet counting",
+        "problem": "Stock is counted by hand once a month, and the numbers are already wrong by the next day.",
+        "how": "A phone photo or a fixed camera counts boxes, sacks or pallets by name, with no training.",
+        "kpi": "count accuracy, hours saved per stocktake",
+        "example": "Open the warehouse photo and type “cardboard box, cable reel”: each one is numbered and counted."
+      },
+      "bottleCount": {
+        "title": "Output counting from a photo",
+        "problem": "Output is estimated at the end of the shift, not counted.",
+        "how": "A camera above the line counts products per photo or per minute, by type.",
+        "kpi": "units per hour, counting errors",
+        "example": "Open the conveyor frame and count “bottle”. Lower the score if some are missed."
+      },
+      "fireWatch": {
+        "title": "Early fire and smoke warning",
+        "problem": "Smoke detectors under high warehouse roofs react late, and open storage has none.",
+        "how": "Existing cameras watch for flames and smoke and alert only when several checks agree.",
+        "kpi": "time to alarm, false alarms per month",
+        "example": "Open the building fire clip: the alarm needs several checks in a row. Then try the sunset: no alarm."
+      },
+      "loneWorker": {
+        "title": "Lone worker down alert",
+        "problem": "Someone working alone at night can lie injured for hours before anyone notices.",
+        "how": "Pose tracking notices a person on the floor who does not get up, and alerts the shift lead.",
+        "kpi": "time to help, incidents caught",
+        "example": "Open the man-lying clip and set the alert to 4 s; on your webcam, lie on the floor to test it."
+      },
+      "stationUse": {
+        "title": "Workstation utilisation",
+        "problem": "Nobody knows how much of the shift each station or machine is actually staffed.",
+        "how": "Zones over each station measure busy time, visits and idle gaps all day.",
+        "kpi": "% time in use per station, idle hours",
+        "example": "Open the warehouse clip: three zones show how much of the time each one is in use."
+      },
+      "loadingBays": {
+        "title": "Loading bay occupancy",
+        "problem": "Trucks wait at the gate while some bays stand empty.",
+        "how": "Each bay is a zone: occupied time and free bays are shown live and per day.",
+        "kpi": "truck waiting time, bay utilisation",
+        "example": "Open the traffic clip: each lane works like a bay, showing busy time and visits."
+      },
+      "counterStaffing": {
+        "title": "Counter and checkout staffing",
+        "problem": "Customers queue at an empty counter while staff are elsewhere.",
+        "how": "Zones behind each counter show when it is staffed and alert when a busy counter is empty.",
+        "kpi": "unstaffed minutes, queue time",
+        "example": "Open the street clip and redraw the zones where staff should stand; empty counters show as free."
+      },
+      "unattendedBags": {
+        "title": "Unattended bags",
+        "problem": "Operators cannot watch every screen for a bag left behind.",
+        "how": "A bag that stays still with nobody near it raises an alert with a snapshot after the limit you set.",
+        "kpi": "time to detect, alerts per day",
+        "example": "Open the luggage clip: the suitcase stays still with nobody near, and the alert fires after 5 s."
+      },
+      "footageSearch": {
+        "title": "Search recordings by description",
+        "problem": "Finding one event in a day of recordings takes hours of scrubbing.",
+        "how": "Type what you look for, like “a white van”, and jump to the matching moments.",
+        "kpi": "minutes per search, incidents found",
+        "example": "Open the traffic clip and search “a red bus”: the timeline jumps to the matching moments."
+      },
+      "gateAccess": {
+        "title": "Gate access by number plate",
+        "problem": "Guards write plates in a notebook and open the barrier by hand.",
+        "how": "Plates are read at the barrier, checked against allow and stop lists, and logged with a photo.",
+        "kpi": "gate time per vehicle, unlisted entries",
+        "example": "Open the red Lada and put “01 H 728 VB” in the list: the plate turns red as a match."
+      },
+      "guestCheckin": {
+        "title": "Guest check-in from a passport",
+        "problem": "Receptionists type passport details by hand, with typos and queues at the desk.",
+        "how": "The passport page is photographed and its machine-readable zone fills the form, proven by check digits.",
+        "kpi": "check-in time, data-entry errors",
+        "example": "Open the specimen passport: name, number and dates are read, and the check digits prove the read."
+      },
+      "kycOnboarding": {
+        "title": "ID card capture for onboarding",
+        "problem": "Customers wait while staff copy ID details into the system.",
+        "how": "The back of the ID card is read on the spot, with every field checked before it is saved.",
+        "kpi": "onboarding minutes, rejected applications",
+        "example": "Open the specimen ID card, then photograph the back of an ID card in good light."
+      },
+      "careHome": {
+        "title": "Fall alerts in care homes",
+        "problem": "A resident who falls at night may wait until the morning round.",
+        "how": "Pose tracking spots a fall or a person lying still and alerts the night nurse, without recording faces.",
+        "kpi": "time to help after a fall",
+        "example": "Open the person-on-the-ground clip, then try a fall on your webcam with your whole body in view."
+      },
+      "livestockCount": {
+        "title": "Herd and flock counting from a photo",
+        "problem": "Counting sheep or cattle by eye at a gate is slow and disputed.",
+        "how": "A photo or drone image is counted by name (“sheep”, “cow”) and every animal is numbered.",
+        "kpi": "count accuracy, time per count",
+        "example": "Upload a photo of your flock or herd and type “sheep” or “cow”: each animal is numbered."
       }
-    }
+    },
+    "example": "Example",
+    "openExample": "Open the example",
+    "tryOwn": "Try with my photo or video"
   },
   "code": {
     "eyebrow": "Free code",
@@ -1743,7 +1968,7 @@
     "rows": [
       {
         "topic": "Trying it",
-        "us": "24 live demos in your browser, on sample clips or your own camera, before any call.",
+        "us": "27 live demos in your browser, on sample clips or your own camera, before any call.",
         "them": "A demo only after a sales call, often a recorded video.",
         "mark": "no"
       },
@@ -1948,7 +2173,7 @@
     "useCases": "Computer vision use cases for factories, shops and sites",
     "services": "Computer vision services in Uzbekistan",
     "pilot": "Two-week video analytics pilot on your cameras",
-    "code": "Free source code for 24 computer vision demos",
+    "code": "Free source code for 27 computer vision demos",
     "openSource": "Open-source computer vision tools, licence-checked",
     "about": "About Nazar Vision",
     "contact": "Contact us: free feasibility check",

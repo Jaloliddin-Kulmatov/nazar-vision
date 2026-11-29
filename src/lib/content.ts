@@ -4,7 +4,7 @@ import {
   ScanLine, Users, ScanFace, PersonStanding, Hand, ScanText, ScanBarcode, Eraser,
   SearchCheck, Layers, Radar, Cpu, Tag, LifeBuoy, Gauge, Bot, Shirt,
   Siren, HardHat, Eye, MousePointerClick, Flame, Timer, ZoomIn, MessageSquareText,
-  CarFront, FlameKindling, HeartPulse, TextSearch, Luggage,
+  CarFront, FlameKindling, HeartPulse, TextSearch, Luggage, Boxes, IdCard, Grid2x2Check,
 } from "lucide-react";
 
 /** Public sample images (CORS-enabled) from the Transformers.js docs dataset on Hugging Face. */
@@ -73,6 +73,9 @@ export const demoSlugs = [
   "fall-detection",
   "video-search",
   "left-behind",
+  "count-anything",
+  "id-reader",
+  "zone-occupancy",
 ] as const;
 export type DemoSlug = (typeof demoSlugs)[number];
 
@@ -129,6 +132,9 @@ export const demos: DemoMeta[] = [
   { slug: "fall-detection", icon: HeartPulse, engine: "MediaPipe", model: "Pose Landmarker Lite + fall rules", size: "6 MB", webcam: true, licence: "Apache-2.0", repos: ["google-ai-edge/mediapipe", "taufeeque9/HumanFallDetection"], group: "safety", cover: "/posters/person-down.jpg" },
   { slug: "video-search", icon: TextSearch, engine: "Transformers.js", model: "CLIP ViT-B/32 (text-to-frame search)", size: "153 MB", webcam: false, licence: "MIT", repos: ["huggingface/transformers.js", "openai/CLIP", "NVIDIA-AI-Blueprints/video-search-and-summarization"], group: "understanding", cover: "/posters/traffic.jpg" },
   { slug: "left-behind", icon: Luggage, engine: "MediaPipe", model: "EfficientDet-Lite0 + tracker", size: "7 MB", webcam: true, licence: "Apache-2.0", repos: ["google-ai-edge/mediapipe", "roboflow/supervision"], group: "safety", cover: "/posters/luggage-floor.jpg" },
+  { slug: "count-anything", icon: Boxes, engine: "Transformers.js", model: "OWLv2 B/16 (count by text)", size: "163 MB", webcam: false, licence: "Apache-2.0", repos: ["huggingface/transformers.js", "google-research/scenic"], group: "counting", cover: "/posters/warehouse.jpg" },
+  { slug: "id-reader", icon: IdCard, engine: "Tesseract.js", model: "Tesseract LSTM + ICAO 9303 check digits", size: "10 MB", webcam: false, licence: "Apache-2.0", repos: ["naptha/tesseract.js", "tesseract-ocr/tesseract"], group: "documents" },
+  { slug: "zone-occupancy", icon: Grid2x2Check, engine: "MediaPipe", model: "EfficientDet-Lite0 + zone timers", size: "7 MB", webcam: true, licence: "Apache-2.0", repos: ["google-ai-edge/mediapipe", "roboflow/supervision"], group: "counting", cover: "/posters/warehouse.jpg" },
 ];
 
 export const getDemo = (slug: string) => demos.find((d) => d.slug === slug);
@@ -147,8 +153,8 @@ export const industries: { id: IndustryId; icon: LucideIcon; demos: DemoSlug[] }
   { id: "retail", icon: ShoppingBag, demos: ["queue-dwell", "movement-heatmap", "people-counter", "video-search", "scene-describe", "face-anonymizer"] },
   { id: "security", icon: ShieldCheck, demos: ["left-behind", "video-search", "plate-reader", "safety-zone", "fire-smoke", "image-enhance", "face-anonymizer"] },
   { id: "traffic", icon: Car, demos: ["plate-reader", "vehicle-speed", "people-counter", "video-search", "fatigue-monitor", "image-enhance"] },
-  { id: "documents", icon: FileText, demos: ["ocr", "scene-describe", "barcode-scanner"] },
-  { id: "agriculture", icon: Wheat, demos: ["defect-check", "object-detection", "background-removal"] },
+  { id: "documents", icon: FileText, demos: ["id-reader", "ocr", "scene-describe", "barcode-scanner"] },
+  { id: "agriculture", icon: Wheat, demos: ["count-anything", "defect-check", "object-detection", "background-removal"] },
   { id: "healthcare", icon: Stethoscope, demos: ["fall-detection", "queue-dwell", "people-counter", "face-anonymizer", "ocr"] },
 ];
 
@@ -173,42 +179,63 @@ export const serviceDemos: Record<(typeof serviceIds)[number], DemoSlug[]> = {
 };
 
 /** Concrete use cases. Copy lives in messages under useCases.items.<id>. Effort: 1 quick win, 2 standard, 3 advanced. */
-export type UseCase = { id: string; industry: IndustryId; demo?: DemoSlug; effort: 1 | 2 | 3 };
+export type UseCase = {
+  id: string;
+  industry: IndustryId;
+  demo?: DemoSlug;
+  /** Sample in that demo that shows this use case; "Open the example" starts it straight away. */
+  sample?: string;
+  effort: 1 | 2 | 3;
+};
 export const useCases: UseCase[] = [
-  { id: "assembly", industry: "manufacturing", demo: "object-detection", effort: 2 },
-  { id: "surface", industry: "manufacturing", demo: "defect-check", effort: 3 },
-  { id: "fillLevel", industry: "manufacturing", demo: "segment-anything", effort: 1 },
-  { id: "labelCheck", industry: "manufacturing", demo: "ocr", effort: 1 },
+  { id: "assembly", industry: "manufacturing", demo: "object-detection", sample: "warehouseVideo", effort: 2 },
+  { id: "surface", industry: "manufacturing", demo: "defect-check", sample: "manCar", effort: 3 },
+  { id: "fillLevel", industry: "manufacturing", demo: "segment-anything", sample: "bottlesFrame", effort: 1 },
+  { id: "labelCheck", industry: "manufacturing", demo: "ocr", sample: "trilingual", effort: 1 },
   { id: "weld", industry: "manufacturing", demo: "defect-check", effort: 3 },
-  { id: "dimensions", industry: "manufacturing", demo: "segment-anything", effort: 2 },
-  { id: "packaging", industry: "manufacturing", demo: "defect-check", effort: 2 },
-  { id: "conveyorCount", industry: "manufacturing", demo: "people-counter", effort: 1 },
-  { id: "machineZone", industry: "manufacturing", demo: "safety-zone", effort: 1 },
-  { id: "ppe", industry: "manufacturing", demo: "ppe-check", effort: 2 },
+  { id: "dimensions", industry: "manufacturing", demo: "segment-anything", sample: "bottlesFrame", effort: 2 },
+  { id: "packaging", industry: "manufacturing", demo: "defect-check", sample: "bread", effort: 2 },
+  { id: "conveyorCount", industry: "manufacturing", demo: "people-counter", sample: "conveyorVideo", effort: 1 },
+  { id: "machineZone", industry: "manufacturing", demo: "safety-zone", sample: "warehouseVideo", effort: 1 },
+  { id: "ppe", industry: "manufacturing", demo: "ppe-check", sample: "hardhatFrame", effort: 2 },
   { id: "gauges", industry: "manufacturing", demo: "ocr", effort: 2 },
   { id: "fabric", industry: "textile", demo: "defect-check", effort: 3 },
   { id: "seams", industry: "textile", demo: "segment-anything", effort: 3 },
   { id: "shade", industry: "textile", demo: "defect-check", effort: 2 },
-  { id: "garmentCount", industry: "textile", demo: "people-counter", effort: 1 },
-  { id: "binPicking", industry: "robotics", demo: "segment-anything", effort: 3 },
-  { id: "cobotSafety", industry: "robotics", demo: "safety-zone", effort: 2 },
+  { id: "garmentCount", industry: "textile", demo: "people-counter", sample: "conveyorVideo", effort: 1 },
+  { id: "binPicking", industry: "robotics", demo: "segment-anything", sample: "bottlesFrame", effort: 3 },
+  { id: "cobotSafety", industry: "robotics", demo: "safety-zone", sample: "workersVideo", effort: 2 },
   { id: "partPose", industry: "robotics", demo: "depth-estimation", effort: 3 },
-  { id: "dock", industry: "logistics", demo: "object-detection", effort: 2 },
-  { id: "forkliftProximity", industry: "logistics", demo: "safety-zone", effort: 2 },
+  { id: "dock", industry: "logistics", demo: "object-detection", sample: "warehouseVideo", effort: 2 },
+  { id: "forkliftProximity", industry: "logistics", demo: "safety-zone", sample: "warehouseVideo", effort: 2 },
   { id: "parcelSize", industry: "logistics", demo: "depth-estimation", effort: 2 },
-  { id: "scanTunnel", industry: "logistics", demo: "barcode-scanner", effort: 1 },
-  { id: "damage", industry: "logistics", demo: "defect-check", effort: 2 },
-  { id: "footfall", industry: "retail", demo: "people-counter", effort: 1 },
-  { id: "queues", industry: "retail", demo: "people-counter", effort: 1 },
-  { id: "shelves", industry: "retail", demo: "object-detection", effort: 2 },
-  { id: "perimeter", industry: "security", demo: "safety-zone", effort: 1 },
-  { id: "privacy", industry: "security", demo: "face-anonymizer", effort: 1 },
-  { id: "vehicleCount", industry: "traffic", demo: "people-counter", effort: 1 },
-  { id: "plates", industry: "traffic", demo: "plate-reader", effort: 2 },
-  { id: "driverFatigue", industry: "traffic", demo: "fatigue-monitor", effort: 2 },
-  { id: "waybills", industry: "documents", demo: "ocr", effort: 1 },
-  { id: "grading", industry: "agriculture", demo: "defect-check", effort: 2 },
-  { id: "livestock", industry: "agriculture", demo: "object-detection", effort: 2 },
-  { id: "bakery", industry: "agriculture", demo: "defect-check", effort: 1 },
-  { id: "falls", industry: "healthcare", demo: "fall-detection", effort: 2 },
+  { id: "scanTunnel", industry: "logistics", demo: "barcode-scanner", sample: "codes", effort: 1 },
+  { id: "damage", industry: "logistics", demo: "defect-check", sample: "manCar", effort: 2 },
+  { id: "footfall", industry: "retail", demo: "people-counter", sample: "crowdVideo", effort: 1 },
+  { id: "queues", industry: "retail", demo: "queue-dwell", sample: "crowdVideo", effort: 1 },
+  { id: "shelves", industry: "retail", demo: "count-anything", sample: "warehouseFrame", effort: 2 },
+  { id: "perimeter", industry: "security", demo: "safety-zone", sample: "workersVideo", effort: 1 },
+  { id: "privacy", industry: "security", demo: "face-anonymizer", sample: "crowdVideo", effort: 1 },
+  { id: "vehicleCount", industry: "traffic", demo: "people-counter", sample: "trafficVideo", effort: 1 },
+  { id: "plates", industry: "traffic", demo: "plate-reader", sample: "carGreen", effort: 2 },
+  { id: "driverFatigue", industry: "traffic", demo: "fatigue-monitor", sample: "driverVideo", effort: 2 },
+  { id: "waybills", industry: "documents", demo: "ocr", sample: "invoice", effort: 1 },
+  { id: "grading", industry: "agriculture", demo: "defect-check", sample: "bread", effort: 2 },
+  { id: "livestock", industry: "agriculture", demo: "object-detection", sample: "street", effort: 2 },
+  { id: "bakery", industry: "agriculture", demo: "defect-check", sample: "bread", effort: 1 },
+  { id: "falls", industry: "healthcare", demo: "fall-detection", sample: "manLyingVideo", effort: 2 },
+  { id: "stockCount", industry: "logistics", demo: "count-anything", sample: "warehouseFrame", effort: 1 },
+  { id: "bottleCount", industry: "manufacturing", demo: "count-anything", sample: "bottlesFrame", effort: 1 },
+  { id: "fireWatch", industry: "logistics", demo: "fire-smoke", sample: "fireSmokeVideo", effort: 2 },
+  { id: "loneWorker", industry: "manufacturing", demo: "fall-detection", sample: "manLyingVideo", effort: 2 },
+  { id: "stationUse", industry: "manufacturing", demo: "zone-occupancy", sample: "warehouseVideo", effort: 1 },
+  { id: "loadingBays", industry: "logistics", demo: "zone-occupancy", sample: "trafficVideo", effort: 2 },
+  { id: "counterStaffing", industry: "retail", demo: "zone-occupancy", sample: "crowdVideo", effort: 1 },
+  { id: "unattendedBags", industry: "security", demo: "left-behind", sample: "luggageFloorVideo", effort: 1 },
+  { id: "footageSearch", industry: "security", demo: "video-search", effort: 1 },
+  { id: "gateAccess", industry: "logistics", demo: "plate-reader", sample: "carRed", effort: 2 },
+  { id: "guestCheckin", industry: "documents", demo: "id-reader", sample: "passportSpecimen", effort: 1 },
+  { id: "kycOnboarding", industry: "documents", demo: "id-reader", sample: "idSpecimen", effort: 2 },
+  { id: "careHome", industry: "healthcare", demo: "fall-detection", sample: "personDownVideo", effort: 2 },
+  { id: "livestockCount", industry: "agriculture", demo: "count-anything", effort: 2 },
 ];

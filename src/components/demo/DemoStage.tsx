@@ -6,7 +6,7 @@ import {
 } from "react";
 import { useTranslations } from "next-intl";
 import {
-  Camera, ImageUp, Images, Film, Square, Pause, Play, Loader2, AlertTriangle, RotateCcw, ShieldCheck, Upload, ScanSearch, LayoutGrid,
+  Camera, ImageUp, Images, Film, Square, Pause, Play, Loader2, AlertTriangle, RotateCcw, ShieldCheck, Upload, ScanSearch, LayoutGrid, Lightbulb,
 } from "lucide-react";
 import { fitWithin, loadImage, loadVideoFrame } from "@/lib/demo/image";
 import { thumbFor } from "@/lib/content";
@@ -63,6 +63,11 @@ export default function DemoStage({
 }: Props) {
   const t = useTranslations("demos.ui");
   const c = useTranslations("common");
+  const items = useTranslations("demos.items");
+  // What footage works best for this demo; "?own=1" (from a use case's "Try with my own") puts it front and centre.
+  const [slug] = useState(() => demoFromPath());
+  const [ownFirst] = useState(() => new URLSearchParams(window.location.search).get("own") === "1");
+  const tip = slug && items.has(`${slug}.yours`) ? items(`${slug}.yours`) : null;
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
@@ -304,7 +309,7 @@ export default function DemoStage({
   useEffect(() => {
     if (started.current || samples.length === 0) return;
     const wanted = new URLSearchParams(window.location.search).get("sample");
-    const pick = samples.find((s) => s.key === wanted) ?? (autoStart ? samples[0] : undefined);
+    const pick = samples.find((s) => s.key === wanted) ?? (autoStart && !ownFirst ? samples[0] : undefined);
     if (!pick) return;
     // The flag is set when the sample really starts, so a cancelled first run (React dev mode) can retry.
     // A timer, not an animation frame: frames don't run in background tabs, timers do.
@@ -503,13 +508,25 @@ export default function DemoStage({
                   <button
                     type="button"
                     onClick={() => fileRef.current?.click()}
-                    className="flex aspect-video w-full flex-col items-center justify-center gap-2 rounded-lg border border-dashed border-line-strong p-3 text-center text-sm font-medium text-muted transition-colors hover:border-cyan hover:text-text"
+                    autoFocus={ownFirst}
+                    className={`flex aspect-video w-full flex-col items-center justify-center gap-2 rounded-lg border border-dashed p-3 text-center text-sm font-medium transition-colors hover:border-cyan hover:text-text ${
+                      ownFirst ? "border-cyan bg-cyan/10 text-text ring-2 ring-cyan/40" : "border-line-strong text-muted"
+                    }`}
                   >
                     <Upload className="size-6 text-cyan" aria-hidden="true" />
                     {t("useOwnFile")}
                   </button>
                 </li>
               </ul>
+              {tip && (
+                <p className={`mt-4 flex gap-2 rounded-lg border p-3 text-sm ${ownFirst ? "border-cyan/50 bg-cyan/10" : "border-line bg-panel/60 text-muted"}`}>
+                  <Lightbulb className="mt-0.5 size-4 shrink-0 text-amber" aria-hidden="true" />
+                  <span>
+                    <span className="font-semibold text-text">{t("yoursTitle")}: </span>
+                    {tip}
+                  </span>
+                </p>
+              )}
               <p className="mt-4 hidden text-xs text-dim sm:block">{t("dropHint")}</p>
             </div>
           )}
