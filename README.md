@@ -34,6 +34,16 @@ With neither a database nor Resend, the form tells visitors to use Telegram or e
 
 `/contact?need=pilot` (or `check`, `deploy`, …) opens the form with that option chosen.
 
+**Telegram alerts for new leads.** Create a bot with @BotFather, send it any message, then set `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (your chat id, or a group the bot is in). Every contact message and every code sign-up then arrives in Telegram too.
+
+Every demo page has a "Request a pilot" button that opens the form already naming the demo (`/contact?need=pilot&demo=<slug>`). The demo is stored with the message, shown on the dashboard, and counted as a lead per demo, so you can see which demos bring customers.
+
+## Guides and SEO
+
+`/guides` holds practical articles (plates in Uzbekistan, choosing cameras, YOLO licences) in all three languages. The text is in `src/lib/guides.ts`; add an entry there and it appears in the list, the sitemap and on the linked demo page.
+
+Every page has its own title, a description under 160 characters, a canonical link and links to its other language versions (`src/lib/seo.ts`). `/sitemap.xml` and `/robots.txt` are generated; submit the sitemap in Google Search Console and Yandex Webmaster once your domain is connected. Only the text that client components need is sent to the browser (`clientMessages` in `src/app/[locale]/layout.tsx`); add a namespace there if a new client component uses one.
+
 ## Demos
 
 All demos run client-side. Models download on first use from Google (MediaPipe), Hugging Face (Transformers.js) and jsDelivr (Tesseract, ZXing). Images never leave the device.

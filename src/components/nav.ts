@@ -10,6 +10,7 @@ export const navItems = [
 export const footerItems = [
   ...navItems,
   { href: "/pilot", key: "pilot" },
+  { href: "/guides", key: "guides" },
   { href: "/open-source", key: "openSource" },
   { href: "/about", key: "about" },
   { href: "/contact", key: "contact" },

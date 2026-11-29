@@ -10,7 +10,7 @@ type Stats = {
   totals: { pageviews: number; visits: number; demo_runs: number; demo_errors: number; contacts: number; signups: number; downloads: number; allSignups: number };
   daily: { day: string; visits: number; pageviews: number; demo_runs: number; signups: number }[];
   pages: Count[];
-  demos: { demo: string; runs: number; webcam: number; uploads: number; errors: number }[];
+  demos: { demo: string; runs: number; webcam: number; uploads: number; errors: number; leads: number }[];
   sources: Count[];
   countries: Count[];
   devices: Count[];
@@ -34,6 +34,7 @@ type Inquiry = {
   message: string;
   emailed: boolean;
   handled: boolean;
+  source: string;
 };
 type Load =
   | { status: "loading" }
@@ -246,6 +247,7 @@ export default function AdminDashboard() {
                   <th className="py-2 text-right font-medium">Own webcam</th>
                   <th className="py-2 text-right font-medium">Own files</th>
                   <th className="py-2 text-right font-medium">Errors</th>
+                  <th className="py-2 text-right font-medium">Leads</th>
                 </tr>
               </thead>
               <tbody className="tabular">
@@ -256,6 +258,7 @@ export default function AdminDashboard() {
                     <td className="py-2 text-right">{r.webcam}</td>
                     <td className="py-2 text-right">{r.uploads}</td>
                     <td className={`py-2 text-right ${r.errors ? "text-danger" : "text-dim"}`}>{r.errors}</td>
+                    <td className={`py-2 text-right ${r.leads ? "font-semibold text-lime" : "text-dim"}`}>{r.leads}</td>
                   </tr>
                 ))}
               </tbody>
@@ -323,6 +326,7 @@ export default function AdminDashboard() {
                       {x}
                     </span>
                   ))}
+                  {q.source && <span className="rounded bg-cyan/10 px-1.5 py-0.5 text-cyan">from demo: {demoTitle(q.source)}</span>}
                   {!q.emailed && <span className="rounded bg-amber/10 px-1.5 py-0.5 text-amber">not emailed</span>}
                 </p>
               </li>

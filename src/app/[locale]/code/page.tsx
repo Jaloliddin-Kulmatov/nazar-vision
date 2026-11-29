@@ -3,6 +3,7 @@ import { statSync } from "node:fs";
 import path from "node:path";
 import { use } from "react";
 import { useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Check } from "lucide-react";
 import { Container, PageHero, Section, SectionHeader } from "@/components/ui";
@@ -12,7 +13,8 @@ import { demos } from "@/lib/content";
 export async function generateMetadata({ params }: PageProps<"/[locale]/code">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "code" });
-  return { title: t("eyebrow"), description: t("subtitle") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, "/code", seo("code"), t("subtitle"));
 }
 
 /** Size of the generated download, shown on the button. */

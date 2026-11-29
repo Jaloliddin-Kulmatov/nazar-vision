@@ -144,3 +144,17 @@ describe("rate limit (memory fallback)", () => {
     expect(memoryHit(visitorKey(LIMITS.contact, "198.51.100.1"), 60, 1_000_000)).toBe(1);
   });
 });
+
+describe("seo helpers", () => {
+  it("keeps snippets under 160 characters, ending on a sentence or a word", async () => {
+    const { snippet } = await import("@/lib/seo");
+    const long = "We build computer vision systems that count, inspect and read. ".repeat(5);
+    const s = snippet(long);
+    expect(s.length).toBeLessThanOrEqual(160);
+    expect(s.endsWith(".")).toBe(true);
+    expect(snippet("short text")).toBe("short text");
+    const words = snippet("word ".repeat(60));
+    expect(words.endsWith("…")).toBe(true);
+    expect(words.length).toBeLessThanOrEqual(161);
+  });
+});

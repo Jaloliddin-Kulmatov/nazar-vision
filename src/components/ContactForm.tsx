@@ -12,7 +12,7 @@ const needIds = ["check", "pilot", "deploy", "care", "labeling", "robotics", "ot
 const timelineIds = ["now", "quarter", "later", "exploring"] as const;
 const budgetIds = ["b1", "b2", "b3", "b4", "unknown"] as const;
 
-export default function ContactForm({ need = "check" }: { need?: (typeof needIds)[number] }) {
+export default function ContactForm({ need = "check", source, message }: { need?: (typeof needIds)[number]; source?: string; message?: string }) {
   const t = useTranslations("contact.form");
   const ind = useTranslations("industries");
   const ch = useTranslations("contact.channels");
@@ -123,6 +123,7 @@ export default function ContactForm({ need = "check" }: { need?: (typeof needIds
         <span className="mb-1.5 block text-muted">{t("message")} *</span>
         <textarea
           name="message"
+          defaultValue={message}
           required
           maxLength={5000}
           rows={5}
@@ -136,6 +137,7 @@ export default function ContactForm({ need = "check" }: { need?: (typeof needIds
         <label>
           Website <input name="website" tabIndex={-1} autoComplete="off" />
         </label>
+        {source && <input type="hidden" name="source" value={source} />}
       </div>
 
       {(status === "error" || status === "invalid" || status === "limited") && (

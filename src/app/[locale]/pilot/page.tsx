@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { use } from "react";
 import { useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CalendarCheck, Clock } from "lucide-react";
 import { ButtonLink, PageHero, Section, SectionHeader } from "@/components/ui";
@@ -12,7 +13,8 @@ import type { DemoSlug } from "@/lib/content";
 export async function generateMetadata({ params }: PageProps<"/[locale]/pilot">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "pilot" });
-  return { title: t("eyebrow"), description: t("subtitle") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, "/pilot", seo("pilot"), t("subtitle"));
 }
 
 /** Tasks that fit a two-week pilot with ready models (custom defect models take longer). */

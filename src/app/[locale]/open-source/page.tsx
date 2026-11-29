@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { use } from "react";
 import { useFormatter, useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Scale } from "lucide-react";
 import { Container, PageHero } from "@/components/ui";
@@ -10,7 +11,8 @@ import { repos, reposUpdatedAt, licenseClass } from "@/lib/repos";
 export async function generateMetadata({ params }: PageProps<"/[locale]/open-source">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "oss" });
-  return { title: t("eyebrow"), description: t("subtitle") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, "/open-source", seo("openSource"), t("subtitle"));
 }
 
 export default function OpenSourcePage({ params }: PageProps<"/[locale]/open-source">) {

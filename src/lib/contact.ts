@@ -9,6 +9,8 @@ export type ContactData = {
   cameras: string;
   timeline: string;
   budget: string;
+  /** Where the visitor came from, e.g. the demo slug behind "Get this on your cameras". */
+  source: string;
 };
 
 export type ContactResult = { ok: true; data: ContactData } | { ok: false; error: string };
@@ -37,6 +39,7 @@ export function validateContact(body: unknown): ContactResult {
     cameras: str(b.cameras, 60),
     timeline: str(b.timeline, 60),
     budget: str(b.budget, 60),
+    source: str(b.source, 60).replace(/[^a-z0-9-]/g, ""),
   };
 
   if (!data.name) return { ok: false, error: "name_required" };
@@ -59,6 +62,7 @@ export function contactEmailHtml(d: ContactData): string {
     ["Cameras / lines", d.cameras],
     ["Timeline", d.timeline],
     ["Budget", d.budget],
+    ["Came from", d.source],
   ]
     .filter(([, v]) => v)
     .map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;color:#666">${k}</td><td>${esc(v)}</td></tr>`)

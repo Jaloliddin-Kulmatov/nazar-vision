@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geologica, JetBrains_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { site } from "@/config/site";
 import Header from "@/components/Header";
@@ -54,6 +54,25 @@ export async function generateMetadata({
   };
 }
 
+/**
+ * Only the text that client components need goes to the browser (about a quarter of all copy);
+ * server components read the rest on the server. Add a namespace here when a client component starts using it.
+ */
+function clientMessages(all: Record<string, unknown>) {
+  const m = all as Record<string, Record<string, unknown>>;
+  return {
+    common: m.common,
+    nav: m.nav,
+    demos: m.demos,
+    industries: m.industries,
+    oss: m.oss,
+    code: { access: m.code.access },
+    contact: { channels: m.contact.channels, form: m.contact.form },
+    home: { live: m.home.live },
+    services: { roi: m.services.roi },
+  };
+}
+
 function organizationLd(locale: string) {
   const sameAs = [site.telegram, site.github].filter(Boolean);
   return {
@@ -76,6 +95,7 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
+  const messages = clientMessages(await getMessages());
 
   return (
     <html
@@ -88,7 +108,7 @@ export default async function LocaleLayout({
           // Company details for search engines (name, site, languages, contact channels that are set up).
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd(locale)).replace(/</g, "\\u003c") }}
         />
-        <NextIntlClientProvider>
+        <NextIntlClientProvider messages={messages}>
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />

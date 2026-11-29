@@ -75,13 +75,14 @@ export async function adminStats(days: number) {
     where at >= ${since} and type = ${type} and ${s(column)} <> ''
     group by 1 order by 2 desc limit ${limit}`;
 
-  const demos = await s<{ demo: string; runs: number; webcam: number; uploads: number; errors: number }[]>`
+  const demos = await s<{ demo: string; runs: number; webcam: number; uploads: number; errors: number; leads: number }[]>`
     select demo,
       count(*) filter (where type = 'demo_run')::int as runs,
       count(*) filter (where type = 'demo_run' and source = 'webcam')::int as webcam,
       count(*) filter (where type = 'demo_run' and source = 'upload')::int as uploads,
-      count(*) filter (where type = 'demo_error')::int as errors
-    from ${ev} where at >= ${since} and demo <> '' and type in ('demo_run', 'demo_error')
+      count(*) filter (where type = 'demo_error')::int as errors,
+      count(*) filter (where type = 'contact')::int as leads
+    from ${ev} where at >= ${since} and demo <> '' and type in ('demo_run', 'demo_error', 'contact')
     group by demo order by runs desc`;
 
   const [pages, countries, devices, locales, referrers, sources] = await Promise.all([
@@ -143,6 +144,7 @@ export type InquiryRow = {
   message: string;
   emailed: boolean;
   handled: boolean;
+  source: string;
 };
 
 export async function listInquiries(limit = 200): Promise<InquiryRow[]> {

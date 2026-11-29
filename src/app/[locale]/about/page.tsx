@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { use } from "react";
 import { useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { BadgeCheck, Lock, Unlock, Sun } from "lucide-react";
 import { Container, PageHero, Section, SectionHeader, Card } from "@/components/ui";
@@ -9,7 +10,8 @@ import { DemoCards, TwoPaths } from "@/components/sections";
 export async function generateMetadata({ params }: PageProps<"/[locale]/about">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "about" });
-  return { title: t("eyebrow"), description: t("subtitle") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, "/about", seo("about"), t("subtitle"));
 }
 
 const icons = [BadgeCheck, Lock, Unlock, Sun];

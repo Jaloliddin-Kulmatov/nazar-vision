@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { use } from "react";
 import { useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Container, PageHero, Section } from "@/components/ui";
 import { OfferLadder } from "@/components/services";
@@ -10,7 +11,8 @@ import { industryIds, useCases } from "@/lib/content";
 export async function generateMetadata({ params }: PageProps<"/[locale]/use-cases">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "useCases" });
-  return { title: t("eyebrow"), description: t("subtitle") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, "/use-cases", seo("useCases"), t("subtitle"));
 }
 
 export default function UseCasesPage({ params }: PageProps<"/[locale]/use-cases">) {

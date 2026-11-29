@@ -1,5 +1,7 @@
 import { useTranslations } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMeta } from "@/lib/seo";
 import { use } from "react";
 import { ShieldCheck, Star, Scale, Play } from "lucide-react";
 import { Container, Section, SectionHeader, ButtonLink } from "@/components/ui";
@@ -19,6 +21,12 @@ const scenes = [
   { slug: "object-detection", sample: "trafficVideo", poster: "/posters/traffic.jpg" },
   { slug: "face-anonymizer", sample: "crowdVideo", poster: "/posters/crowd.jpg" },
 ] as const;
+
+export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+  return pageMeta(locale, "", t("title"), t("description"), { absoluteTitle: true });
+}
 
 export default function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = use(params);

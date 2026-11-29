@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nazar Vision — Computer vision & robot perception for business",
-    "description": "We build computer vision systems that count, inspect, read and guide robots — for manufacturing, textiles, logistics, retail and more. Try our live demos in your browser."
+    "description": "Computer vision for factories, warehouses and shops in Uzbekistan: safety alerts, counting, number plates and quality checks. Try 24 live demos in your browser."
   },
   "nav": {
     "solutions": "Solutions",
@@ -21,7 +21,8 @@
     "account": "Account",
     "pilot": "Pilot",
     "privacy": "Privacy",
-    "terms": "Terms"
+    "terms": "Terms",
+    "guides": "Guides"
   },
   "common": {
     "tryIt": "Try it",
@@ -1059,7 +1060,10 @@
       "searchNote": "Describe it in English, in a few words. The video never leaves your computer.",
       "searchMoments": "Best moments",
       "searchEmpty": "Type something to search for.",
-      "searchIndexed": "{n} frames read in {s} s"
+      "searchIndexed": "{n} frames read in {s} s",
+      "ownCamerasTitle": "Want this on your own cameras?",
+      "ownCamerasText": "We set it up on your site in a two-week pilot and show you the accuracy on your own footage before you decide.",
+      "ownCamerasCta": "Request a pilot"
     },
     "card": {
       "video": "Video and webcam",
@@ -1315,7 +1319,8 @@
       "whatsapp": "Message on WhatsApp",
       "email": "Email us",
       "telegramShort": "Write on Telegram"
-    }
+    },
+    "fromDemo": "I tried the “{demo}” demo and would like this on our cameras. Our site: "
   },
   "footer": {
     "tagline": "Computer vision applications for business.",
@@ -1936,5 +1941,34 @@
         ]
       }
     ]
+  },
+  "seo": {
+    "demos": "Live computer vision demos in your browser",
+    "solutions": "Computer vision solutions by industry",
+    "useCases": "Computer vision use cases for factories, shops and sites",
+    "services": "Computer vision services in Uzbekistan",
+    "pilot": "Two-week video analytics pilot on your cameras",
+    "code": "Free source code for 24 computer vision demos",
+    "openSource": "Open-source computer vision tools, licence-checked",
+    "about": "About Nazar Vision",
+    "contact": "Contact us: free feasibility check",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "demo": "{title}: live demo",
+    "guides": "Video analytics guides: cameras, plates, licences"
+  },
+  "guides": {
+    "eyebrow": "Guides",
+    "title": "Practical guides for buying video analytics",
+    "subtitle": "Straight answers to the questions buyers ask before a camera project: what cameras you need, what accuracy to expect and what licences mean.",
+    "minutes": "{n} min read",
+    "updated": "Updated {date}",
+    "read": "Read the guide",
+    "all": "All guides",
+    "tryDemo": "Try it yourself",
+    "ctaTitle": "Want to know if this works on your site?",
+    "ctaText": "Send a one-minute clip from your camera. The feasibility check is free and you get a written answer within five business days.",
+    "ctaButton": "Request a free check",
+    "ctaPilot": "See how a pilot works"
   }
 }

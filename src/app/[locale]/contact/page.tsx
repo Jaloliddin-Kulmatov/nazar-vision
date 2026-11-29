@@ -1,25 +1,30 @@
 import type { Metadata } from "next";
 import { use } from "react";
 import { useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CalendarDays, Send, MessageCircle, Mail, ArrowUpRight } from "lucide-react";
 import { Container, PageHero } from "@/components/ui";
 import ContactForm from "@/components/ContactForm";
 import { Faq } from "@/components/sections";
 import { site } from "@/config/site";
+import { getDemo } from "@/lib/content";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/contact">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "contact" });
-  return { title: t("eyebrow"), description: t("subtitle") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, "/contact", seo("contact"), t("subtitle"));
 }
 
 const needs = ["check", "pilot", "deploy", "care", "labeling", "robotics", "other"] as const;
 
 export default function ContactPage({ params, searchParams }: PageProps<"/[locale]/contact">) {
   const { locale } = use(params);
-  const { need } = use(searchParams);
+  const { need, demo } = use(searchParams);
   const preset = needs.find((n) => n === need);
+  const fromDemo = typeof demo === "string" && getDemo(demo) ? demo : undefined;
+  const d = useTranslations("demos");
   setRequestLocale(locale);
   const t = useTranslations("contact");
   const p = useTranslations("pricing");
@@ -36,7 +41,7 @@ export default function ContactPage({ params, searchParams }: PageProps<"/[local
     <>
       <PageHero eyebrow={t("eyebrow")} title={t("title")} subtitle={t("subtitle")} />
       <Container className="grid gap-10 py-14 lg:grid-cols-[1.4fr_1fr]">
-        <ContactForm need={preset} />
+        <ContactForm need={preset} source={fromDemo} message={fromDemo ? t("fromDemo", { demo: d(`items.${fromDemo}.title`) }) : undefined} />
         <aside className="space-y-4">
           {channels.length > 0 && <h2 className="font-display text-lg font-semibold">{t("channels.title")}</h2>}
           <ul className="space-y-3">

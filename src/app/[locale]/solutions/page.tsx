@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { use } from "react";
 import { useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AlertTriangle, Check, BarChart3, ArrowRight, Info } from "lucide-react";
 import { Container, PageHero, ButtonLink } from "@/components/ui";
@@ -10,7 +11,8 @@ import { industries, getDemo } from "@/lib/content";
 export async function generateMetadata({ params }: PageProps<"/[locale]/solutions">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "solutionsPage" });
-  return { title: t("eyebrow"), description: t("subtitle") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, "/solutions", seo("solutions"), t("subtitle"));
 }
 
 export default function SolutionsPage({ params }: PageProps<"/[locale]/solutions">) {

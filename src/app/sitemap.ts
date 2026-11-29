@@ -2,12 +2,13 @@ import type { MetadataRoute } from "next";
 import { site } from "@/config/site";
 import { routing } from "@/i18n/routing";
 import { demoSlugs } from "@/lib/content";
+import { guides } from "@/lib/guides";
 
 /** Public pages, each listed once per language with its translations, so search engines show the right one. */
-const pages = ["", "/demos", "/solutions", "/use-cases", "/services", "/pilot", "/code", "/open-source", "/about", "/contact", "/privacy", "/terms"];
+const pages = ["", "/demos", "/solutions", "/use-cases", "/services", "/pilot", "/code", "/open-source", "/about", "/contact", "/privacy", "/terms", "/guides"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = [...pages, ...demoSlugs.map((s) => `/demos/${s}`)];
+  const paths = [...pages, ...demoSlugs.map((s) => `/demos/${s}`), ...guides.map((g) => `/guides/${g.slug}`)];
   const now = new Date();
   return paths.flatMap((path) => {
     const languages = Object.fromEntries([

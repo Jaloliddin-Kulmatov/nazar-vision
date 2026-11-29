@@ -93,6 +93,7 @@ async function migrate(db: postgres.Sql) {
       handled boolean not null default false
     );
     create index if not exists inquiries_created_idx on nazar_vision.inquiries (created_at);
+    alter table nazar_vision.inquiries add column if not exists source text not null default '';
     create table if not exists nazar_vision.rate_limits (
       key text primary key,
       window_start timestamptz not null default now(),
@@ -201,8 +202,8 @@ export async function findSignupByEmail(email: string, markVerified = false): Pr
 /** Keeps every contact-form message, so none is lost when email isn't set up or fails. */
 export async function saveInquiry(d: ContactData, emailed: boolean) {
   const s = await db();
-  await s`insert into nazar_vision.inquiries (name, email, company, phone, industry, need, cameras, timeline, budget, message, emailed)
-    values (${d.name}, ${d.email}, ${d.company}, ${d.phone}, ${d.industry}, ${d.need}, ${d.cameras}, ${d.timeline}, ${d.budget}, ${d.message}, ${emailed})`;
+  await s`insert into nazar_vision.inquiries (name, email, company, phone, industry, need, cameras, timeline, budget, message, emailed, source)
+    values (${d.name}, ${d.email}, ${d.company}, ${d.phone}, ${d.industry}, ${d.need}, ${d.cameras}, ${d.timeline}, ${d.budget}, ${d.message}, ${emailed}, ${d.source})`;
 }
 
 /**

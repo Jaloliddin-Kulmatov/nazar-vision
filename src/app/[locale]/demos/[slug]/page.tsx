@@ -2,14 +2,17 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { use } from "react";
 import { useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowLeft, Cpu, HardDriveDownload, Briefcase, ExternalLink, Code2, BadgeCheck } from "lucide-react";
+import { ArrowLeft, Cpu, HardDriveDownload, Briefcase, ExternalLink, Code2, BadgeCheck, Camera, BookOpen } from "lucide-react";
 import { Container, ButtonLink } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import DemoLoader from "@/components/demo/DemoLoader";
 import { DemoCards } from "@/components/sections";
 import { demos, demoSlugs, getDemo, industries, type DemoSlug } from "@/lib/content";
+import { guides } from "@/lib/guides";
+import type { Locale } from "@/i18n/routing";
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) => demoSlugs.map((slug) => ({ locale, slug })));
@@ -19,7 +22,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/demos/[s
   const { locale, slug } = await params;
   if (!getDemo(slug)) return {};
   const t = await getTranslations({ locale, namespace: `demos.items.${slug}` });
-  return { title: t("title"), description: t("short") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, `/demos/${slug}`, seo("demo", { title: t("title") }), t("short"));
 }
 
 export default function DemoPage({ params }: PageProps<"/[locale]/demos/[slug]">) {
@@ -33,6 +37,7 @@ export default function DemoPage({ params }: PageProps<"/[locale]/demos/[slug]">
   const ind = useTranslations("industries");
   const Icon = meta.icon;
   const usedIn = industries.filter((i) => i.demos.includes(meta.slug));
+  const guide = guides.find((g) => g.demo === meta.slug);
   // Same job first (other safety demos for a safety demo), then the rest.
   const others = demos.filter((d) => d.slug !== meta.slug);
   const related = [...others.filter((d) => d.group === meta.group), ...others.filter((d) => d.group !== meta.group)]
@@ -69,6 +74,17 @@ export default function DemoPage({ params }: PageProps<"/[locale]/demos/[slug]">
 
       <Container className="pb-10">
         <DemoLoader slug={meta.slug} />
+
+        {/* The step from "this works" to "do this for us": a pilot request that already names the demo. */}
+        <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-xl border border-cyan/40 bg-gradient-to-r from-cyan/10 via-panel to-panel p-5 sm:flex-row sm:items-center sm:p-6">
+          <div className="min-w-0">
+            <p className="font-display text-lg font-bold">{t("ui.ownCamerasTitle")}</p>
+            <p className="mt-1 text-sm text-muted">{t("ui.ownCamerasText")}</p>
+          </div>
+          <ButtonLink href={`/contact?need=pilot&demo=${meta.slug}`} className="shrink-0">
+            <Camera className="size-4" aria-hidden="true" /> {t("ui.ownCamerasCta")}
+          </ButtonLink>
+        </div>
 
         <div className="mt-12 grid gap-4 md:grid-cols-2">
           <div className="rounded-xl border border-line bg-panel/60 p-6">
@@ -108,11 +124,16 @@ export default function DemoPage({ params }: PageProps<"/[locale]/demos/[slug]">
                 </li>
               ))}
             </ul>
+            {guide && (
+              <Link href={`/guides/${guide.slug}`} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan hover:text-cyan-hi">
+                <BookOpen className="size-4" aria-hidden="true" /> {guide.text[locale as Locale].title}
+              </Link>
+            )}
             <div className="mt-5 flex flex-wrap gap-3">
               <ButtonLink href="/code">
                 <Code2 className="size-4" aria-hidden="true" /> {t("getCode")}
               </ButtonLink>
-              <ButtonLink href="/contact" variant="ghost">
+              <ButtonLink href={`/contact?demo=${meta.slug}`} variant="ghost">
                 {c("talkToUs")}
               </ButtonLink>
             </div>

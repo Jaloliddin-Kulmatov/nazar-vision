@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nazar Vision — Biznes uchun kompyuter ko‘rish va robot idroki",
-    "description": "Biz sanaydigan, tekshiradigan, o‘qiydigan va robotlarni boshqaradigan kompyuter ko‘rish tizimlarini yaratamiz — ishlab chiqarish, to‘qimachilik, logistika, savdo va boshqa sohalar uchun. Jonli demolarni brauzeringizda sinab ko‘ring."
+    "description": "Zavod, ombor va do‘konlar uchun kompyuter ko‘rishi: xavfsizlik, sanash, davlat raqamlari va sifat nazorati. Brauzerda 24 ta jonli demo."
   },
   "nav": {
     "solutions": "Yechimlar",
@@ -21,7 +21,8 @@
     "account": "Akkaunt",
     "pilot": "Pilot",
     "privacy": "Maxfiylik",
-    "terms": "Shartlar"
+    "terms": "Shartlar",
+    "guides": "Maqolalar"
   },
   "common": {
     "tryIt": "Sinab ko‘ring",
@@ -1059,7 +1060,10 @@
       "searchNote": "Bir necha so‘z bilan inglizcha yozing. Video kompyuteringizdan chiqmaydi.",
       "searchMoments": "Eng mos lahzalar",
       "searchEmpty": "Nima qidirishni yozing.",
-      "searchIndexed": "{n} ta kadr {s} s da o‘qildi"
+      "searchIndexed": "{n} ta kadr {s} s da o‘qildi",
+      "ownCamerasTitle": "Buni o‘z kameralaringizda xohlaysizmi?",
+      "ownCamerasText": "Ikki haftalik pilotda obyektingizga o‘rnatamiz va qaror qilishingizdan oldin o‘z videongizdagi aniqlikni ko‘rsatamiz.",
+      "ownCamerasCta": "Pilot so‘rash"
     },
     "card": {
       "video": "Video va veb-kamera",
@@ -1315,7 +1319,8 @@
       "whatsapp": "WhatsApp’da yozish",
       "email": "Email yozish",
       "telegramShort": "Telegramda yozish"
-    }
+    },
+    "fromDemo": "«{demo}» demosini sinab ko‘rdim va buni kameralarimizda xohlaymiz. Obyektimiz: "
   },
   "footer": {
     "tagline": "Biznes uchun kompyuter ko‘rish ilovalari.",
@@ -1936,5 +1941,34 @@
         ]
       }
     ]
+  },
+  "seo": {
+    "demos": "Brauzerda kompyuter ko‘rishi demolari",
+    "solutions": "Sohalar bo‘yicha kompyuter ko‘rishi yechimlari",
+    "useCases": "Zavod va do‘konlar uchun kompyuter ko‘rishi misollari",
+    "services": "O‘zbekistonda kompyuter ko‘rishi xizmatlari",
+    "pilot": "Kameralaringizda ikki haftalik videoanalitika piloti",
+    "code": "24 ta kompyuter ko‘rishi demosining bepul kodi",
+    "openSource": "Ochiq kodli kompyuter ko‘rishi vositalari",
+    "about": "Nazar Vision haqida",
+    "contact": "Aloqa: bepul imkoniyat tekshiruvi",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "demo": "{title}: onlayn demo",
+    "guides": "Videoanalitika haqida maqolalar: kameralar, raqamlar, litsenziyalar"
+  },
+  "guides": {
+    "eyebrow": "Maqolalar",
+    "title": "Videoanalitika tanlayotganlar uchun amaliy maqolalar",
+    "subtitle": "Kamera loyihasidan oldingi savollarga to‘g‘ri javoblar: qanday kameralar kerak, qanday aniqlik kutish va litsenziyalar nimani anglatadi.",
+    "minutes": "{n} daqiqa o‘qish",
+    "updated": "Yangilangan: {date}",
+    "read": "O‘qish",
+    "all": "Barcha maqolalar",
+    "tryDemo": "O‘zingiz sinab ko‘ring",
+    "ctaTitle": "Bu sizning obyektingizda ishlashini bilmoqchimisiz?",
+    "ctaText": "Kamerangizdan bir daqiqalik video yuboring. Tekshiruv bepul, yozma javob besh ish kuni ichida.",
+    "ctaButton": "Bepul tekshiruv so‘rash",
+    "ctaPilot": "Pilot qanday o‘tadi"
   }
 }

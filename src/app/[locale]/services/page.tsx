@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { use } from "react";
 import { useTranslations } from "next-intl";
+import { pageMeta } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Container, Section, SectionHeader, ButtonLink } from "@/components/ui";
 import { Pipeline, ServicesGrid } from "@/components/sections";
@@ -12,7 +13,8 @@ import { site } from "@/config/site";
 export async function generateMetadata({ params }: PageProps<"/[locale]/services">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "services" });
-  return { title: t("eyebrow"), description: t("subtitle") };
+  const seo = await getTranslations({ locale, namespace: "seo" });
+  return pageMeta(locale, "/services", seo("services"), t("subtitle"));
 }
 
 /** Small visual sample for each annotation type. */
